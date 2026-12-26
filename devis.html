@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr" data-passe="plonge">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Préparez une demande de devis gratuit pour vos bureaux, vitres, commerces, parkings ou espaces verts à Annecy. Précisez vos besoins et votre commune.">
+<title>Simulateur de devis gratuit à Annecy | Eternel Nettoyage</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<script src="kit.js" defer blocking="render"></script>
+<link rel="stylesheet" href="biblio/bouton-lame.css">
+<style>
+.compo-750aa1c1 { padding: 2rem 6vw 3rem; background: var(--fond-2); }
+.compo-750aa1c1 .mentions { max-width: 50rem; margin: auto; border-left: 2px solid var(--accent); padding-left: clamp(1rem,3vw,2.4rem); }
+.compo-750aa1c1 h2 { font-size: clamp(1.35rem,2.6vw,2.2rem); line-height: 1.15; margin: 0 0 1rem; }
+.compo-750aa1c1 p { font-size: 1rem; line-height: 1.65; margin: .8rem 0; max-width: 68ch; }
+.compo-750aa1c1 details { margin-top: 1.2rem; border-top: 1px solid var(--ligne); }
+.compo-750aa1c1 summary { cursor: pointer; padding: 1rem 0; font-weight: 600; line-height: 1.4; }
+.compo-750aa1c1 summary:focus-visible, .compo-750aa1c1 a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.compo-750aa1c1 a { text-decoration: underline; text-underline-offset: .2em; }
+@media (prefers-reduced-motion: reduce) { .compo-750aa1c1, .compo-750aa1c1 *, .compo-750aa1c1 *::before, .compo-750aa1c1 *::after { animation: none !important; transition: none !important; } }
+</style>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Simulateur de devis gratuit à Annecy | Eternel Nettoyage">
+<meta property="og:description" content="Préparez une demande de devis gratuit pour vos bureaux, vitres, commerces, parkings ou espaces verts à Annecy. Précisez vos besoins et votre commune.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Eternel Nettoyage">
+<meta property="og:url" content="https://eternel-nettoyage.fr/devis.html">
+<meta property="og:image" content="https://eternel-nettoyage.fr/images/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Page d&#x27;accueil de Eternel Nettoyage">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="index.html">Eternel Nettoyage</a>
+<nav aria-label="Principal"><ul class="menu">
+<li><a href="index.html">Accueil</a></li>
+<li><a href="prestations.html">Nos prestations</a></li>
+<li><a href="articles.html">Derniers articles</a></li>
+<li><a href="contact.html">Nous contacter</a></li>
+</ul></nav>
+<div class="header-actions"><a href="tel:+33970707591">09 70 70 75 91</a><a class="btn" href="devis.html">Demander un devis</a></div>
+</div>
+</header>
+<main>
+<section class="page-head"><div class="wrap"><h1>Simulateur de devis</h1><p class="lede">Décrivez les espaces à entretenir pour demander un devis gratuit et personnalisé. Aucun prix n’est calculé en ligne.</p></div></section>
+
+<section class="section nuit" id="demande"><div class="wrap duo-form"><div><h2>Quelle prestation vous intéresse ?</h2><p>Cette maquette non officielle est réservée aux essais. Utilisez des coordonnées fictives.</p><a class="numero" href="tel:+33970707591">09 70 70 75 91</a>
+<a class="numero" href="tel:+33624853570">06 24 85 35 70</a>
+<p>1 b chemin du piou - 74940 ANNECY</p></div>
+<form class="form etapes" data-envoi="__API_URL__/api/contact">
+<fieldset data-etape="Prestation"><legend>Que souhaitez-vous faire nettoyer ou entretenir ?</legend><div class="choix" data-requis><label><input type="checkbox" name="prestation" value="Nettoyage et entretien de bureaux">Nettoyage et entretien de bureaux</label><label><input type="checkbox" name="prestation" value="Lavage de vitres">Lavage de vitres</label><label><input type="checkbox" name="prestation" value="Nettoyage d&#x27;espaces de vente">Nettoyage d&#x27;espaces de vente</label><label><input type="checkbox" name="prestation" value="Conciergerie d&#x27;entreprise">Conciergerie d&#x27;entreprise</label><label><input type="checkbox" name="prestation" value="Nettoyage en fin de chantier">Nettoyage en fin de chantier</label><label><input type="checkbox" name="prestation" value="Nettoyage et entretien de parkings">Nettoyage et entretien de parkings</label><label><input type="checkbox" name="prestation" value="Nettoyage piscine et espace vert">Nettoyage piscine et espace vert</label></div></fieldset>
+<fieldset data-etape="Besoin"><legend>Quels espaces sont concernés ?</legend><label>Votre message<textarea name="message" required></textarea></label></fieldset>
+<fieldset data-etape="Lieu"><legend>Où se trouvent les locaux ?</legend><div class="paire"><label>Société<input type="text" name="societe" autocomplete="organization"></label><label>Code Postal<input type="text" name="code_postal" autocomplete="postal-code" inputmode="numeric" required></label></div>
+<label>Commune<input type="text" name="commune" autocomplete="address-level2"></label></fieldset>
+<fieldset data-etape="Coordonnées"><legend>Comment vous répondre ?</legend><div class="paire"><label>Nom<input type="text" name="name" autocomplete="name" required></label><label>E-mail<input type="email" name="email" autocomplete="email" required></label></div>
+<div class="paire"><label>Téléphone<input type="tel" name="telephone" autocomplete="tel"></label><label>J&#x27;autorise ce site ainsi que SWOAX France (Econeto) à conserver mes données personnelles transmises via ce formulaire.<input type="text" name="j_autorise_ce_site_ainsi_que_swoax_france_econeto_a_conserve" required></label></div></fieldset>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Tester la demande de devis</button>
+</form>
+</div></section>
+
+<section class="compo compo-750aa1c1" id="conditions">
+<div class="mentions"><h2>Utilisation de vos coordonnées</h2><p>En renseignant votre numéro, vous acceptez d'être contacté(e) uniquement pour le traitement de votre demande (rappel, devis ou information). Cela ne constitue pas un consentement à une prospection commerciale téléphonique ultérieure.</p><details><summary>Conditions d’utilisation du formulaire d’origine</summary><div><p>Depuis le 11 août 2026, le démarchage téléphonique des consommateurs est soumis à un consentement préalable (loi du 30 juin 2025) ; le service Bloctel a pris fin.</p><p>Usage réservé : Ce formulaire est strictement dédié à nos clients. Conformément à l'Art. L34-5 du CPCE et à l'Art. 21 du RGPD, nous nous opposons à toute prospection commerciale. Tout abus sera signalé par SWOAX France et l'entreprise destinataire auprès de la CNIL et de Signal-Spam.</p><p>La politique de gestion des données personnelles est accessible dans la rubrique « Vie privée » du <a href="https://www.eternel-nettoyage.fr">site officiel d’Eternel Nettoyage</a>.</p></div></details></div>
+</section>
+
+<section class="section"><div class="wrap">
+<div class="section-head"><h2>Questions sur le devis</h2></div>
+<div class="questions"><details><summary>La demande de devis est-elle gratuite ?</summary><p>Oui. Eternel Nettoyage propose un devis gratuit et personnalisé.</p></details><details><summary>Que préciser si je ne connais pas la surface exacte ?</summary><p>Décrivez les pièces et leur usage. Pour un parking, vous pouvez indiquer le nombre de places. Pour des vitres, précisez leur nombre et leur hauteur.</p></details><details><summary>Comment faire une demande réelle ?</summary><p>Utilisez le formulaire du <a href="https://www.eternel-nettoyage.fr">site officiel d’Eternel Nettoyage</a> ou appelez le <a href="tel:+33970707591">09 70 70 75 91</a>.</p></details><details><summary>Où adresser une candidature ?</summary><p>Dans le <a href="contact.html">formulaire de contact</a>, choisissez « Recherche d&#x27;emploi / travail » plutôt qu’une demande de devis.</p></details></div>
+</div></section>
+</main>
+<footer class="site-footer nuit"><div class="wrap">
+<p class="brand">Eternel Nettoyage</p>
+<ul><li data-copie="L’adresse">1 b chemin du piou - 74940 ANNECY</li><li>Eternel Nettoyage (SIREN : 511102444)</li><li><a href="tel:+33970707591">09 70 70 75 91</a></li><li><a href="tel:+33624853570">06 24 85 35 70</a></li></ul><ul><li><a href="index.html">Accueil</a></li><li><a href="prestations.html">Nos prestations</a></li><li><a href="devis.html">Simulateur de devis</a></li><li><a href="articles.html">Derniers articles</a></li><li><a href="contact.html">Nous contacter</a></li></ul><ul><li><a href="https://pixabay.com">Photos : Pixabay</a></li></ul>
+</div></footer>
+<aside class="rappel-discret" id="rappel-discret" aria-label="Être rappelé"><p>Vous préférez être rappelé ?</p><form class="form-rappel" data-envoi="__API_URL__/api/contact"><input type="tel" name="telephone" autocomplete="tel" aria-label="Votre numéro de téléphone" placeholder="06 00 00 00 00" required><button class="btn" type="submit">Être rappelé</button></form></aside>
+</body>
+</html>

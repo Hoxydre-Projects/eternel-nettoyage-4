@@ -1,0 +1,522 @@
+{
+ "version": 1,
+ "plan": {
+  "name": "eternel-nettoyage-4",
+  "design": "Un immeuble d’Annecy dessiné en coupe occupe l’accueil : du parking souterrain à la terrasse, chaque espace donne accès à sa prestation de nettoyage.\nDes volumes anthracite, des menuiseries en bois sombre, des vitrages traversés par la lumière du lac et le doré du monogramme original.\nLes pièces s’avancent au toucher, comme des tiroirs d’une maquette d’architecte. Le reste du site laisse respirer les textes d’origine.\nLe devis reste accessible sans manipuler la scène.",
+  "pages": [
+   {
+    "file": "index.html",
+    "title": "Accueil",
+    "purpose": "Une coupe interactive d’immeuble donne accès aux sept prestations par le hall de conciergerie, le jardin avec piscine, le plateau en fin de chantier, la boutique, les bureaux, la façade vitrée et le parking ; viennent ensuite un rapprochement progressif sur les surfaces, le texte « Nettoyage profess"
+   },
+   {
+    "file": "prestations.html",
+    "title": "Nos prestations",
+    "purpose": "Un répertoire architectural à sept chapitres déplie les textes et photographies disponibles du site d’origine pour la conciergerie d’entreprise, le nettoyage piscine et espace vert avec tonte de pelouse et taille de haies, le nettoyage en fin de chantier, le nettoyage d’espaces de vente, le nettoyag"
+   },
+   {
+    "file": "devis.html",
+    "title": "Simulateur de devis",
+    "purpose": "Un formulaire progressif reprend le parcours de demande de devis gratuit avec la prestation choisie, la description du besoin, la société, les coordonnées, le code postal et la commune, sans calcul de prix ni estimation fictive ; il conserve les mentions de consentement et les conditions d’utilisati"
+   },
+   {
+    "file": "articles.html",
+    "title": "Derniers articles",
+    "purpose": "Un journal chronologique conserve les vingt titres et dates fournis et présente en lecture dépliable les textes effectivement disponibles, dont « Pourquoi choisir un service de nettoyage professionnel pour vos bureaux à Annecy ? », sans rédiger les articles manquants à partir de leur seul titre."
+   },
+   {
+    "file": "contact.html",
+    "title": "Nous contacter",
+    "purpose": "Une page de correspondance regroupe les coordonnées et le formulaire original avec les choix Demande de devis, Recherche d'emploi / travail et Autre demande, les champs obligatoires, les mentions relatives au téléphone et aux données personnelles, le bouton Envoyer et un accès au rappel, le choix de"
+   }
+  ],
+  "backend": "contact-form",
+  "direction": "eclat",
+  "accent": "#c5a16a",
+  "audience": "Les responsables de bureaux, commerces et locaux professionnels à Annecy constituent le public principal supposé, compte tenu des prestations et articles publiés. Ils cherchent d’abord à savoir si leur espace et leur commune sont couverts. Le frein supposé est la difficulté à définir leur besoin et à anticiper le coût sans tarif publié. L’entretien de bureaux mène directement au devis gratuit, les six autres prestations restent accessibles en un geste et les candidats disposent d’une entrée distincte dans le formulaire.",
+  "palette": {
+   "sombre": "#111a20",
+   "accent": "#c5a16a",
+   "clair": "#faf9f6",
+   "neutre": "#e6dfd2"
+  },
+  "signature": "bloc",
+  "experience": "On touche les pièces d’un immeuble pour choisir sa prestation, puis on passe la raclette sur une vitre face au lac d’Annecy.",
+  "ecriture": "net",
+  "accueil": "lieu",
+  "univers": "propre",
+  "identite": {
+   "nom": "Eternel Nettoyage",
+   "nom_court": "Eternel",
+   "telephone": [
+    "09 70 70 75 91",
+    "06 24 85 35 70"
+   ],
+   "adresse": "1 b chemin du piou - 74940 ANNECY",
+   "mentions": "Eternel Nettoyage (SIREN : 511102444)",
+   "action": {
+    "texte": "Demander un devis",
+    "lien": "devis.html"
+   },
+   "maquette": true,
+   "rappel": true,
+   "bouton": "lame",
+   "passage": "plonge",
+   "domaine": "eternel-nettoyage.fr"
+  }
+ },
+ "blocs": {
+  "index.html": {
+   "file": "index.html",
+   "titre": "Eternel Nettoyage | Nettoyage professionnel à Annecy",
+   "description": "Nettoyage de bureaux, commerces, vitres et parkings à Annecy et ses environs. Consultez les sept prestations d’Eternel Nettoyage et demandez un devis gratuit.",
+   "sections": [
+    {
+     "type": "scene",
+     "ancre": "immeuble",
+     "html": "<div class=\"visite\"><div class=\"entree\"><div class=\"repere\"><span></span> Annecy et ses environs</div><h1 data-entre=\"mots\">Nettoyage professionnel <span>sur Annecy.</span></h1><p class=\"intro\">Eternel Nettoyage, votre partenaire propreté à Annecy.</p><a class=\"btn\" href=\"devis.html\">Demander un devis gratuit</a><div class=\"choix\"><p>Quel espace souhaitez-vous faire nettoyer ?</p><div class=\"selection\"><a class=\"fiche fb\" href=\"prestations.html#bureaux\">Nettoyage et entretien de bureaux <span>↗</span></a><a class=\"fiche fp\" href=\"prestations.html#piscine\">Nettoyage piscine et espace vert <span>↗</span></a><a class=\"fiche fv\" href=\"prestations.html#vitres\">Lavage de vitres <span>↗</span></a><a class=\"fiche fc\" href=\"prestations.html#chantier\">Nettoyage en fin de chantier <span>↗</span></a><a class=\"fiche fm\" href=\"prestations.html#vente\">Nettoyage d’espaces de vente <span>↗</span></a><a class=\"fiche fh\" href=\"prestations.html#conciergerie\">Conciergerie d’entreprise <span>↗</span></a><a class=\"fiche fg\" href=\"prestations.html#parkings\">Nettoyage et entretien de parkings <span>↗</span></a></div></div></div><div class=\"maquette\" data-entre=\"non\"><svg class=\"alpes\" viewBox=\"0 0 760 720\" fill=\"none\" aria-hidden=\"true\"><path d=\"M0 242L61 198 94 208 170 144 199 165 246 111 275 139 306 124 358 182 406 173 470 112 512 130 556 78 600 99 628 75 687 130 760 151\" stroke=\"#C5A16A\" stroke-width=\"1.3\"/><path d=\"M0 260L88 226 125 232 197 190 261 203 358 178 457 216 549 163 596 173 668 138 760 180M0 274H760M0 281H760M0 289H760\" stroke=\"#82969B\" stroke-width=\"1\"/><circle cx=\"560\" cy=\"97\" r=\"60\" stroke=\"#C5A16A\"/><path d=\"M16 614H749M16 621H749M60 40V670M54 40H66M54 614H66M54 670H66\" stroke=\"#859397\" stroke-width=\"1\" stroke-dasharray=\"3 6\"/></svg><div class=\"batiment\"><div class=\"terrasse\"><label class=\"piece piscine\"><input type=\"radio\" name=\"local\" value=\"piscine\" aria-label=\"Piscine et espace vert\"><img data-photo=\"exterieurs\" alt=\"Piscine bordée de bois et de végétation\"><span class=\"plaque\">Piscine et jardin</span><span class=\"point\"></span></label><div class=\"garde\" aria-hidden=\"true\"></div></div><div class=\"niveau haut\"><label class=\"piece bureau\"><input type=\"radio\" name=\"local\" value=\"bureaux\" checked aria-label=\"Bureaux\"><img data-photo=\"bureaux\" alt=\"Bureaux lumineux séparés par des lames verticales\"><span class=\"plaque\">Bureaux</span><span class=\"point\"></span></label><label class=\"piece vitre\"><input type=\"radio\" name=\"local\" value=\"vitres\" aria-label=\"Vitres\"><img data-photo=\"facade\" alt=\"Lavage d’une façade vitrée sur cordes\"><span class=\"plaque\">Vitres</span><span class=\"point\"></span></label></div><div class=\"niveau milieu\"><label class=\"piece travaux\"><input type=\"radio\" name=\"local\" value=\"chantier\" aria-label=\"Fin de chantier\"><svg viewBox=\"0 0 250 135\" preserveAspectRatio=\"xMidYMid slice\" aria-hidden=\"true\"><path fill=\"#B3ADA1\" d=\"M0 0H250V135H0Z\"/><path fill=\"#E3DDD0\" d=\"M0 0H250L218 20H28Z\"/><path fill=\"#D4CABB\" d=\"M28 20H218V100H28Z\"/><path fill=\"#948B7F\" d=\"M0 135L28 100H218L250 135Z\"/><path fill=\"#EDF3EF\" d=\"M109 25H211V98H109Z\"/><path fill=\"#A5B9BB\" d=\"M109 73L133 58 151 66 178 42 211 60V98H109Z\"/><path stroke=\"#4B4943\" stroke-width=\"3\" d=\"M109 25H211V98H109ZM160 25V98M109 57H211\"/><path stroke=\"#5C5346\" stroke-width=\"4\" fill=\"none\" d=\"M44 105L67 24 91 105M60 43H74M56 58H78M52 73H82M48 88H86\"/><path fill=\"#F0E6D5\" d=\"M118 103H174V109H118ZM128 112H188V118H128Z\"/><path fill=\"#6A6257\" d=\"M187 94H207L204 110H190Z\"/><path stroke=\"#E0D3B9\" stroke-width=\"2\" d=\"M15 130L37 103M227 132L210 103M87 130L94 103\"/></svg><span class=\"plaque\">Fin de chantier</span><span class=\"point\"></span></label><label class=\"piece magasin\"><input type=\"radio\" name=\"local\" value=\"vente\" aria-label=\"Espaces de vente\"><img data-photo=\"boutique\" alt=\"Rayonnages en bois sombre d’une boutique de vêtements\"><span class=\"plaque\">Boutique</span><span class=\"point\"></span></label></div><div class=\"niveau rez\"><label class=\"piece accueil\"><input type=\"radio\" name=\"local\" value=\"conciergerie\" aria-label=\"Conciergerie d’entreprise\"><img data-photo=\"hall\" alt=\"Hall d’entrée aux reflets dorés\"><span class=\"plaque\">Conciergerie</span><span class=\"point\"></span></label><div class=\"porte\" aria-hidden=\"true\"><span></span><span></span><span></span></div></div><div class=\"niveau sous\"><label class=\"piece garage\"><input type=\"radio\" name=\"local\" value=\"parking\" aria-label=\"Parkings\"><img data-photo=\"parking\" alt=\"Allée d’un parking souterrain\"><span class=\"plaque\">Parking</span><span class=\"point\"></span></label></div></div><div class=\"legende\">Choisissez une pièce de l’immeuble.</div></div></div>",
+     "css": "&{background:#111A20;color:#FAF9F6;overflow:hidden;position:relative}.visite{max-width:1640px;margin:auto;padding:clamp(2rem,5vw,5rem) 5.5%;display:grid;gap:1.5rem;align-items:center}.entree{min-width:0;position:relative;z-index:2}.repere{font-size:.75rem;letter-spacing:.13em;text-transform:uppercase;display:flex;align-items:center;gap:.8rem;color:#E3C697}.repere>span{width:2.25rem;height:1px;background:#C5A16A}h1{font-family:var(--titre);font-weight:600;line-height:.98;font-size:clamp(2.45rem,10.5vw,5rem);letter-spacing:-.055em;margin:1.15rem 0;color:#FAF9F6;overflow-wrap:normal}h1 span{display:block;color:#D6B47D}.intro{font-size:clamp(1rem,1.5vw,1.25rem);line-height:1.45;max-width:28ch;color:#D7DCDB;margin:0 0 1.6rem}.entree .btn{background:#D0AF79;color:#111A20;border-color:#D0AF79;min-height:3.25rem;font-weight:600}.choix{margin-top:2.6rem;padding-top:1.25rem;border-top:1px solid #495256;max-width:29rem}.choix p{font-size:.88rem;color:#C4CCCE;margin:0 0 .5rem}.fiche{display:none;align-items:center;justify-content:space-between;gap:1rem;color:#fff;font:500 clamp(1.18rem,2vw,1.75rem)/1.15 var(--titre);text-decoration:none;min-height:3.4rem}.fiche span{color:#D6B47D;font-size:1.5rem}.fiche:hover{text-decoration:underline;text-underline-offset:.25em}.visite:has(.bureau input:checked) .fb,.visite:has(.piscine input:checked) .fp,.visite:has(.vitre input:checked) .fv,.visite:has(.travaux input:checked) .fc,.visite:has(.magasin input:checked) .fm,.visite:has(.accueil input:checked) .fh,.visite:has(.garage input:checked) .fg{display:flex}.maquette{position:relative;isolation:isolate;width:100%;max-width:840px;margin:auto;aspect-ratio:1/1.04;display:grid;align-items:center}.alpes{position:absolute;inset:0;width:100%;height:100%;opacity:.48;z-index:-1}.batiment{position:relative;width:82%;height:85%;margin-left:8%;display:grid;grid-template-rows:18fr 25fr 23fr 20fr 17fr;gap:clamp(4px,.6vw,10px);background:#252B2E;box-shadow:0 25px 35px #05090B70;transform:skewY(-3deg)}.batiment:after{content:'';position:absolute;left:100%;top:18%;width:9%;bottom:0;background:repeating-linear-gradient(90deg,#352C29 0 5px,#59483D 5px 7px,#262322 7px 9px);transform:skewY(33deg);transform-origin:left top;z-index:-1;border-top:3px solid #8F7755}.niveau,.terrasse{display:flex;position:relative;gap:clamp(4px,.6vw,10px);min-height:0;background:#20272A}.niveau:after,.terrasse:after{content:'';position:absolute;top:100%;height:clamp(4px,.6vw,10px);width:103%;left:-1.5%;background:#3C4141;border-top:1px solid #A18C6B;box-shadow:0 4px 6px #1118;pointer-events:none}.terrasse{background:#111A20;margin-right:15%;margin-left:12%}.terrasse:before{content:'';position:absolute;inset:-6% -5% 0 100%;background:#59483D;transform:skewY(30deg);transform-origin:left bottom}.garde{position:absolute;bottom:0;left:0;right:0;height:27%;pointer-events:none;border-top:1px solid #F1E3C6;background:repeating-linear-gradient(90deg,transparent 0 16%,#E8D7AB88 16% 16.5%)}.piece{display:block;position:relative;flex:1;min-width:0;min-height:0;cursor:pointer;isolation:isolate;background:#3C3934;transition:transform .38s cubic-bezier(.2,.8,.2,1),box-shadow .38s}.piece img,.piece svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;z-index:-2}.piece:before{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#101920AB,transparent 65%);z-index:-1;pointer-events:none}.piece:after{content:'';position:absolute;inset:0;border:1px solid #BDB1A04D;box-shadow:inset 0 5px 10px #1116;pointer-events:none}.piece input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;z-index:5}.piece:has(input:focus-visible){outline:3px solid white;outline-offset:4px}.piece:has(input:checked),.piece:hover{transform:translate(-3.5%,3%) scale(1.035);box-shadow:7px -4px 0 #8D734F,12px 12px 24px #070B0D99;z-index:4}.piece:has(input:checked):after{border:2px solid #E0BC83}.bureau{flex:1.9}.travaux{flex:1.1}.vitre img{object-position:50% 40%}.garage img{object-position:50% 56%}.piscine img{object-position:50% 62%}.plaque{position:absolute;bottom:8%;left:5%;padding:.28em .55em;background:#111A20E8;color:white;font-size:clamp(.72rem,1.1vw,1rem);font-weight:500;line-height:1.15;white-space:nowrap;z-index:2}.piece:has(input:checked) .plaque{background:#E0BC83;color:#111A20}.point{position:absolute;right:7%;top:13%;width:10px;height:10px;border-radius:50%;background:#FFF4DA;box-shadow:0 0 0 4px #111A2055}.piece:has(input:checked) .point{background:#D6AC68;box-shadow:0 0 0 4px #FFF7DF99}.porte{width:26%;display:flex;gap:5%;padding:5% 4% 0;background:repeating-linear-gradient(90deg,#463C35 0 5px,#55463B 5px 7px)}.porte span{flex:1;background:linear-gradient(115deg,#A6BABA,#374247);border-top:2px solid #D0AF79}.sous{margin:0 -4%}.sous:before{content:'';position:absolute;inset:-5px -8% auto;height:2px;background:#AC9E85}.legende{position:absolute;left:5%;bottom:-2%;color:#CAD0CF;font-size:.8rem}.maquette:has(.piece:hover) .alpes{opacity:.7}@media(max-width:51.99rem){.visite{position:relative;padding-bottom:9.5rem;gap:.8rem}.entree{position:static}.choix{position:absolute;bottom:1.2rem;left:5.5%;right:5.5%;margin:0;max-width:none}.maquette{max-width:32rem}.intro{max-width:34ch;margin-bottom:1rem}.legende{bottom:-3%}.batiment{height:88%}.plaque{font-size:clamp(.68rem,3vw,.85rem)}.point{width:7px;height:7px}.repere{font-size:.69rem}}@media(min-width:52rem){.visite{grid-template-columns:42fr 58fr;min-height:min(90svh,980px);gap:2%}h1{font-size:clamp(2.9rem,5.25vw,5.8rem)}.maquette{aspect-ratio:1/1.02}.legende{left:8%}}@media(prefers-reduced-motion:reduce){.piece{transition:none}}"
+    },
+    {
+     "type": "scene",
+     "ancre": "vitres",
+     "html": "<div data-epingle><div class=\"baie\"><img data-photo=\"annecy\" alt=\"Le lac d’Annecy et les montagnes au-delà de la rive arborée\"><div class=\"buee\"></div><div class=\"raclette\" aria-hidden=\"true\"><svg viewBox=\"0 0 600 145\" preserveAspectRatio=\"none\"><path d=\"M5 4H595V16H5Z\" fill=\"#111A20\"/><path d=\"M12 16H588V28H12Z\" fill=\"#B5B8B4\"/><path d=\"M12 17H588\" stroke=\"#FAF9F6\" stroke-width=\"3\"/><path d=\"M244 28H356L325 52H275Z\" fill=\"#636B6B\"/><path d=\"M280 40H320L315 128Q300 144 285 128Z\" fill=\"#212A2E\"/><path d=\"M282 48H318V62H282Z\" fill=\"#C5A16A\"/><path d=\"M291 70V122\" stroke=\"#657074\" stroke-width=\"3\"/></svg></div><div class=\"montant\"></div><div class=\"discours\"><p>Lavage de vitres</p><h2>La vue sur le lac.</h2><a href=\"prestations.html#vitres\">Voir la prestation de lavage de vitres <span>↗</span></a></div><div class=\"joints\" aria-hidden=\"true\"></div></div></div>",
+     "css": "&{background:#111A20;color:white}.baie{height:calc(100svh - 5rem);min-height:25rem;position:relative;overflow:hidden;isolation:isolate;background:#516D77}.baie>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 53%;z-index:-3}.buee{position:absolute;inset:0;background:linear-gradient(115deg,#FDFDFB75,#EFF3EFCC 38%,#CBD4D385 75%,#FFFEFBB0);backdrop-filter:blur(13px) saturate(.5);clip-path:inset(calc(var(--avance,0) * 105%) 0 0 0);z-index:-2}.buee:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(103deg,transparent 0 6%,#FFF3 6.1% 6.3%,transparent 6.5% 9%)}.raclette{position:absolute;width:102%;height:clamp(6rem,16vw,14rem);left:-1%;top:0;transform:translateY(calc(var(--avance,0) * (100svh - 4rem)));pointer-events:none;z-index:1;filter:drop-shadow(0 7px 6px #1114)}.raclette svg{width:100%;height:100%;display:block}.montant{position:absolute;inset:0;border:clamp(8px,1.4vw,24px) solid #282422;box-shadow:inset 0 0 0 3px #A58D6C,inset 0 0 24px #1118;pointer-events:none;z-index:2}.joints{position:absolute;left:0;right:0;bottom:0;height:3%;background:#3C322C;border-top:2px solid #B6A085;z-index:3}.discours{position:absolute;left:6%;bottom:10%;background:#111A20F2;color:#fff;padding:clamp(1.4rem,3.4vw,3.5rem);z-index:4;max-width:88%;border-left:3px solid #C5A16A}.discours p{font-size:.8rem;letter-spacing:.15em;text-transform:uppercase;color:#E0C597;margin:0 0 1rem}.discours h2{font:500 clamp(2.35rem,5.7vw,6rem)/1 var(--titre);letter-spacing:-.045em;color:white;margin:0 0 1.5rem}.discours a{display:flex;align-items:center;gap:1rem;color:#fff;text-decoration:underline;text-underline-offset:.35em;font-size:clamp(.9rem,1.2vw,1.15rem);line-height:1.5}.discours a span{color:#D6B47D;text-decoration:none}@media(prefers-reduced-motion:reduce){.raclette,.buee{display:none}}"
+    },
+    {
+     "type": "scene",
+     "ancre": "secteurs",
+     "html": "<div class=\"secteurs\"><div class=\"adresse\"><p>Zones d’intervention</p><h2 data-entre=\"monte\">Annecy et ses environs</h2><a href=\"contact.html\">Nous contacter <span>↗</span></a></div><div class=\"communes\"><div><span>Annecy</span><span>Annecy-le-Vieux</span></div><div><span>Menthon-Saint-Bernard</span><span>Talloires</span></div><div><span>Chavanod</span><span>Vallée de l’Arve</span></div><div><span>Savoie</span></div></div></div>",
+     "css": "&{background:#E6DFD2;color:#111A20}.secteurs{max-width:1540px;margin:auto;display:grid;gap:2.5rem;padding:clamp(3.5rem,8vw,8rem) 6%}.adresse p{font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;margin:0 0 1rem;color:#554737}.adresse h2{font:500 clamp(2.7rem,5.3vw,5.8rem)/1 var(--titre);letter-spacing:-.055em;max-width:11ch;margin:0 0 1.7rem;color:#111A20}.adresse a{display:inline-flex;gap:1.2rem;align-items:center;border-bottom:1px solid #111A20;color:#111A20;padding-bottom:.35rem;text-decoration:none;font-weight:600}.adresse a span{font-size:1.35rem}.communes{border-top:1px solid #9C958A;align-self:center}.communes div{display:flex;align-items:baseline;flex-wrap:wrap;gap:.7rem 1.8rem;padding:1.2rem 0;border-bottom:1px solid #A8A092;font:500 clamp(1.25rem,2vw,2rem)/1.2 var(--titre);letter-spacing:-.025em}.communes span+span:before{content:'/';margin-right:1.8rem;color:#80633E}@media(min-width:52rem){.secteurs{grid-template-columns:40fr 60fr;gap:5%}}@media(max-width:34rem){.communes div{display:grid;gap:.65rem}.communes span+span:before{content:none}}"
+    },
+    {
+     "type": "scene",
+     "ancre": "preparer-bureaux",
+     "html": "<div class=\"atelier\"><div class=\"guide\"><h2 data-entre=\"monte\">Avant le passage dans vos bureaux</h2><p>Quelques gestes simples permettent de dégager les surfaces à nettoyer. Cochez-les directement sur le plan.</p><div class=\"liste\"><label><input type=\"checkbox\" name=\"documents\"><span>Rangez les documents confidentiels.</span></label><label><input type=\"checkbox\" name=\"sol\"><span>Retirez les cartons des passages.</span></label><label><input type=\"checkbox\" name=\"vitres\"><span>Dégagez les rebords des fenêtres.</span></label></div><p class=\"fin\">Les surfaces sont dégagées. Pensez aussi à signaler les équipements fragiles.</p><a class=\"suite\" href=\"prestations.html#bureaux\">Voir l’entretien des bureaux <span>↗</span></a></div><div class=\"dessin\" data-entre=\"pose\"><svg viewBox=\"0 0 600 500\" fill=\"none\" aria-hidden=\"true\"><path d=\"M35 154L324 44 565 168 270 312Z\" fill=\"#D8D0BE\"/><path d=\"M35 154L324 44V185L35 301Z\" fill=\"#A99F8D\"/><path d=\"M324 44L565 168V307L324 185Z\" fill=\"#C3B8A3\"/><path d=\"M35 301L324 185 565 307 270 453Z\" fill=\"#E9E4DA\"/><path d=\"M35 301L270 453 565 307V322L270 469 35 316Z\" fill=\"#786B58\"/><path d=\"M35 301L270 453V469L35 316Z\" fill=\"#B09B7B\"/><path d=\"M55 162L303 68V161L55 259Z\" fill=\"#A1B9BE\" stroke=\"#3D4849\" stroke-width=\"6\"/><path d=\"M58 227L114 184 147 194 225 122 251 132 300 101V161L58 256Z\" fill=\"#657E83\"/><path d=\"M57 238L301 143V163L57 258Z\" fill=\"#85A9AF\"/><path d=\"M137 132V228M220 100V195M55 207L302 112\" stroke=\"#3D4849\" stroke-width=\"5\"/><path d=\"M47 261L303 160 321 169 64 271Z\" fill=\"#F5EEE0\"/><path d=\"M44 295L267 440M97 275L320 414M151 253L372 388M205 231L426 362M260 209L479 336M314 189L532 310\" stroke=\"#C3BAA9\" stroke-width=\"1.5\"/><path d=\"M352 91L534 183V270L352 177Z\" fill=\"#625041\"/><path d=\"M364 111L522 192M364 134L522 214M364 157L522 237\" stroke=\"#98816A\" stroke-width=\"5\"/><path d=\"M368 104L368 164M395 119V178M422 132V192M449 145V205M476 159V219M503 173V232\" stroke=\"#372F2A\" stroke-width=\"3\"/><path d=\"M151 283L320 210 445 273 274 354Z\" fill=\"#80654B\"/><path d=\"M151 283L274 354 445 273V283L274 365 151 294Z\" fill=\"#4E4036\"/><path d=\"M160 292V330M273 359V402M435 282V324M318 236V265\" stroke=\"#3E4240\" stroke-width=\"8\"/><path d=\"M258 255L313 232 359 254 304 278Z\" fill=\"#B0A58F\"/><path d=\"M310 245V207\" stroke=\"#343D40\" stroke-width=\"7\"/><path d=\"M257 189L347 229V267L257 224Z\" fill=\"#243238\" stroke=\"#505B5C\" stroke-width=\"4\"/><path d=\"M263 197L341 232V258L263 220Z\" fill=\"#819A9F\"/><path d=\"M284 292L334 269 360 282 309 307Z\" fill=\"#D9D9D0\"/><path d=\"M291 293L336 273M297 297L341 277M305 301L348 282\" stroke=\"#737C79\" stroke-width=\"2\"/><path d=\"M359 337L416 308 448 324 391 356Z\" fill=\"#354247\"/><path d=\"M391 356V386M369 395L391 386 410 397M391 386L415 375\" stroke=\"#354247\" stroke-width=\"5\"/><path d=\"M414 310V271L454 291V331Z\" fill=\"#45565C\"/><g class=\"papiers\"><path d=\"M183 278L235 256 271 274 218 298Z\" fill=\"#F8F5EC\" stroke=\"#9C8C74\" stroke-width=\"2\"/><path d=\"M190 271L240 250 277 267 225 290Z\" fill=\"#FFFEFA\" stroke=\"#9C8C74\" stroke-width=\"2\"/><path d=\"M208 271L243 256M218 275L253 260M227 278L249 269\" stroke=\"#7F8C90\" stroke-width=\"2\"/></g><g class=\"cartons\"><path d=\"M79 303L122 284 163 305 119 326Z\" fill=\"#D2AB74\"/><path d=\"M79 303L119 326V368L79 343Z\" fill=\"#AD8454\"/><path d=\"M119 326L163 305V345L119 368Z\" fill=\"#87623F\"/><path d=\"M101 293L141 315V333\" stroke=\"#F2DAB0\" stroke-width=\"7\"/></g><g class=\"plante\"><path d=\"M89 227L119 215 138 225 107 238Z\" fill=\"#4A4037\"/><path d=\"M91 229L107 238 136 226 131 245 106 255 96 249Z\" fill=\"#9D654B\"/><path d=\"M110 228Q89 212 94 187Q116 199 110 228M111 227Q112 193 133 194Q132 215 111 227M110 226Q95 198 111 178Q124 200 110 226\" fill=\"#506B56\"/></g><path d=\"M15 145L321 28 585 159M15 158V327L267 488 584 333V176\" stroke=\"#C5A16A\" stroke-width=\"1.5\" stroke-dasharray=\"5 7\"/></svg><div class=\"mesure\"><span>Plan de préparation</span><span class=\"compte\" aria-hidden=\"true\"></span></div></div></div>",
+     "css": "&{background:#111A20;color:#FAF9F6;overflow:hidden}.atelier{max-width:1540px;margin:auto;padding:clamp(3.8rem,8vw,8rem) 6%;display:grid;gap:2.6rem;align-items:center;counter-reset:taches}.guide{min-width:0}.guide h2{font:500 clamp(2.5rem,5vw,5.2rem)/1.02 var(--titre);letter-spacing:-.05em;color:#FAF9F6;max-width:15ch;margin:0 0 1.4rem}.guide p{font-size:clamp(1rem,1.35vw,1.2rem);line-height:1.6;color:#D4DDDE;max-width:42ch;margin:0 0 1.7rem}.liste{border-top:1px solid #455359;margin-bottom:1.7rem}.liste label{display:flex;align-items:center;gap:1rem;min-height:4.3rem;padding:.85rem 0;border-bottom:1px solid #455359;cursor:pointer;font-size:clamp(.98rem,1.3vw,1.12rem);line-height:1.4}.liste input{appearance:none;flex:none;width:1.5rem;height:1.5rem;border:1.5px solid #D6B47D;border-radius:2px;margin:0;display:grid;place-items:center;cursor:pointer;transition:background .22s}.liste input:checked{background:#D6B47D;counter-increment:taches}.liste input:checked:after{content:'';width:.65rem;height:.33rem;border-left:2px solid #111A20;border-bottom:2px solid #111A20;transform:translateY(-1px) rotate(-45deg)}.liste input:focus-visible{outline:3px solid white;outline-offset:5px}.liste label:hover span{color:#E3C697}.liste input:checked+span{color:#C9D3D2}.suite{display:inline-flex;align-items:center;gap:1rem;min-height:3rem;color:#E3C697;font-weight:600;text-decoration:underline;text-underline-offset:.35em}.suite span{transition:transform .25s}.suite:hover span{transform:translate(3px,-3px)}.dessin{position:relative;min-width:0;width:100%;max-width:47rem;margin:auto}.dessin svg{display:block;width:100%;height:auto;overflow:visible}.dessin .papiers,.dessin .cartons,.dessin .plante{transition:transform .5s cubic-bezier(.2,.7,.3,1),opacity .35s;transform-box:fill-box;transform-origin:center}.atelier:has(input[name=documents]:checked) .papiers{transform:translate(135px,-100px) scale(.55);opacity:0}.atelier:has(input[name=sol]:checked) .cartons{transform:translate(-75px,35px);opacity:0}.atelier:has(input[name=vitres]:checked) .plante{transform:translate(45px,-20px) scale(.7);opacity:0}.mesure{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:1rem;margin-top:1.25rem;border-top:1px solid #596367;color:#D1D9D9;font-size:.85rem}.compte{display:flex;gap:.4rem;width:3.6rem;height:4px;background:linear-gradient(90deg,#536066 0 29%,transparent 29% 35%,#536066 35% 64%,transparent 64% 70%,#536066 70%)}.atelier:has(input[name=documents]:checked){--a:#D6B47D}.atelier:has(input[name=sol]:checked){--b:#D6B47D}.atelier:has(input[name=vitres]:checked){--c:#D6B47D}.compte{background:linear-gradient(90deg,var(--a,#536066) 0 29%,transparent 29% 35%,var(--b,#536066) 35% 64%,transparent 64% 70%,var(--c,#536066) 70%)}.guide .fin{display:none;color:#E3C697;font-size:1rem}.atelier:has(input[name=documents]:checked):has(input[name=sol]:checked):has(input[name=vitres]:checked) .fin{display:block}@media(max-width:51.99rem){.atelier{gap:1.5rem}.guide{display:contents}.guide h2{order:0;margin:0}.guide>p:not(.fin){order:1;margin:0}.dessin{order:2;max-width:26rem}.liste{order:3;margin:0}.guide .fin{order:4;margin:0}.suite{order:5}.mesure{margin-top:.5rem}}@media(min-width:52rem){.atelier{grid-template-columns:43fr 57fr;gap:5%}.dessin{transform:translateX(3%)}}@media(prefers-reduced-motion:reduce){.dessin .papiers,.dessin .cartons,.dessin .plante,.liste input,.suite span{transition:none}}"
+    },
+    {
+     "type": "manifeste",
+     "ancre": "engagement",
+     "titre": "Respect, équité et bienveillance au travail",
+     "texte": "Chez Eternel Nettoyage, nous plaçons le respect de nos salariés au cœur de notre démarche. Une rémunération juste, des conditions de travail saines et un climat bienveillant assurent à nos équipes la reconnaissance qu’elles méritent pour un service de qualité."
+    },
+    {
+     "type": "questions",
+     "ancre": "questions",
+     "titre": "Préparer votre demande de nettoyage",
+     "elements": [
+      {
+       "question": "Combien de temps faut-il pour nettoyer des bureaux ?",
+       "reponse": "Eternel Nettoyage indique qu’une intervention typique peut durer de 2 à 4 heures. La durée dépend de la taille de vos bureaux et de vos besoins."
+      },
+      {
+       "question": "Comment distinguer l’entretien des bureaux du lavage des vitres ?",
+       "reponse": "Pour les postes de travail et les locaux, choisissez [l’entretien de bureaux](prestations.html#bureaux). Pour les surfaces vitrées, consultez [le lavage de vitres](prestations.html#vitres). Si vous souhaitez les deux, précisez-le dans votre demande."
+      },
+      {
+       "question": "Que comprend l’entretien des espaces verts ?",
+       "reponse": "Eternel Nettoyage propose notamment la tonte de pelouse et la taille de haies. [Voir la prestation piscine et espace vert](prestations.html#piscine)."
+      },
+      {
+       "question": "Quelles informations préparer pour le devis ?",
+       "reponse": "Notez la commune, la surface approximative des locaux et les espaces concernés. Pour un entretien régulier, indiquez aussi la fréquence souhaitée."
+      },
+      {
+       "question": "Comment proposer ma candidature ?",
+       "reponse": "Dans le [formulaire de contact](contact.html), choisissez « Recherche d’emploi / travail » comme type de demande."
+      }
+     ]
+    },
+    {
+     "type": "appel",
+     "ancre": "devis-gratuit",
+     "titre": "Un devis pour vos locaux",
+     "texte": "Pour un devis gratuit et personnalisé, contactez Eternel Nettoyage à Annecy.",
+     "action": {
+      "texte": "Ouvrir le simulateur de devis",
+      "lien": "devis.html"
+     },
+     "biblio": [
+      "waves"
+     ]
+    }
+   ]
+  },
+  "prestations.html": {
+   "file": "prestations.html",
+   "titre": "Nettoyage professionnel à Annecy | Nos prestations | Eternel Nettoyage",
+   "description": "Entretien de bureaux et de commerces, lavage de vitres, parkings, fin de chantier, conciergerie et espaces verts à Annecy. Devis gratuit.",
+   "sections": [
+    {
+     "type": "entete",
+     "titre": "Nos prestations",
+     "texte": "Du parking aux bureaux, choisissez l’espace à entretenir à Annecy et dans ses environs."
+    },
+    {
+     "type": "scene",
+     "ancre": "repertoire",
+     "html": "<div class=\"repertoire\"><div class=\"plan\" aria-hidden=\"true\" data-entre=\"ouvre\"><svg viewBox=\"0 0 430 370\" fill=\"none\"><path d=\"M30 309L176 355L409 285L263 239Z\" fill=\"#181b1d\"/><path d=\"M44 287V103L176 144V329L44 287Z\" fill=\"#373b3c\"/><path d=\"M176 144L391 78V263L176 329Z\" fill=\"#25292b\"/><path d=\"M44 103L258 38L391 78L176 144Z\" fill=\"#484a47\"/><path d=\"M67 101L258 44L367 78L176 136Z\" fill=\"#242829\"/><path d=\"M86 101L193 69L266 91L159 124Z\" fill=\"#72999e\"/><path d=\"M101 101L190 74L248 91L159 118Z\" fill=\"#9bb7b6\"/><path d=\"M212 65L255 52L345 79L303 92Z\" fill=\"#756c4e\"/><g stroke=\"#c7aa70\" stroke-width=\"1.3\"><path d=\"M44 103L176 144L391 78M44 164L176 205L391 139M44 226L176 267L391 201M44 287L176 329L391 263M176 144V329\"/><path d=\"M44 103L258 38L391 78V263L176 329L44 287Z\"/></g><g fill=\"#88a2a3\"><path d=\"M55 117L164 151V190L55 156Z\"/><path d=\"M187 151L379 92V130L187 189Z\"/><path d=\"M55 179L164 213V252L55 218Z\"/><path d=\"M187 213L379 154V192L187 251Z\"/></g><g fill=\"#d5c3a0\"><path d=\"M55 241L164 275V314L55 280Z\"/><path d=\"M187 275L379 216V254L187 313Z\"/></g><g stroke=\"#292d2e\" stroke-width=\"4\"><path d=\"M83 125V165M111 134V174M139 143V183M221 141V180M260 128V168M299 117V156M338 105V144M83 187V227M111 196V236M139 205V245M221 203V242M260 190V230M299 179V218M338 167V206M221 265V304M260 252V292M299 241V280M338 229V268\"/></g><g stroke=\"#f5e4c4\" stroke-width=\"1.2\" opacity=\".65\"><path d=\"M60 126L78 153M117 143L135 170M253 137L228 174M332 113L307 150M62 189L81 217M252 199L228 236M332 175L307 212\"/></g><g fill=\"#242829\"><path d=\"M62 263L157 292V310L62 281Z\"/><path d=\"M194 287L213 281V302L194 308Z\"/></g><path d=\"M22 313L176 362L416 289\" stroke=\"#b89c68\" stroke-dasharray=\"3 6\"/><path d=\"M44 89V66M176 130V107M391 65V42\" stroke=\"#c7aa70\" stroke-width=\"1\"/></svg></div><div class=\"noms\"><a href=\"prestations.html#bureaux\">Bureaux</a><a href=\"prestations.html#vitres\">Vitres</a><a href=\"prestations.html#commerces\">Espaces de vente</a><a href=\"prestations.html#conciergerie\">Conciergerie d’entreprise</a><a href=\"prestations.html#chantier\">Fin de chantier</a><a href=\"prestations.html#parkings\">Parkings</a><a href=\"prestations.html#exterieurs\">Piscine et espaces verts</a></div></div>",
+     "css": "&{background:#232729;color:#f7f5ef;padding:clamp(1.5rem,5vw,6rem) 6vw}.repertoire{display:grid;max-width:88rem;margin:auto;gap:1.5rem;align-items:center}.plan{max-width:28rem;margin:-2rem auto 0;width:80%}.plan svg{display:block;width:100%;height:auto}.noms{border-top:1px solid #76694e}.noms a{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.5rem;padding:.8rem 0;border-bottom:1px solid #515451;text-decoration:none;color:inherit;font-family:var(--titre);font-size:clamp(1.1rem,2.3vw,2.1rem);line-height:1.15;transition:color .25s,transform .25s}.noms a:after{content:'';width:.55rem;height:.55rem;border-right:1.5px solid #d6b87f;border-bottom:1.5px solid #d6b87f;transform:rotate(45deg);margin-right:.5rem;flex:none}.noms a:is(:hover,:focus-visible,:active){color:#e7c98d;transform:translateX(.3rem)}.noms a:focus-visible{outline:2px solid #e7c98d;outline-offset:4px}@media(min-width:52rem){.repertoire{grid-template-columns:1fr 1.1fr;gap:7vw}.plan{width:110%;max-width:38rem;margin:-3rem 0 -3rem -5%}.noms a{padding:1.1rem 0}}@media(prefers-reduced-motion:reduce){.noms a{transition:none}.noms a:is(:hover,:focus-visible,:active){transform:none}}"
+    },
+    {
+     "type": "chapitres",
+     "elements": [
+      {
+       "ancre": "bureaux",
+       "titre": "Nettoyage et entretien de bureaux",
+       "texte": "À Annecy, Eternel Nettoyage propose des services de nettoyage et d'entretien de bureaux adaptés à vos besoins.\nNous intervenons dans des bureaux de toutes tailles, de la petite entreprise locale aux grandes sociétés.\nUne intervention typique peut durer de 2 à 4 heures, selon la taille et les besoins spécifiques de votre espace.",
+       "photo": "bureaux",
+       "action": {
+        "texte": "Demander un devis pour mes bureaux",
+        "lien": "devis.html"
+       }
+      },
+      {
+       "ancre": "vitres",
+       "titre": "Lavage de vitres",
+       "texte": "Vous souhaitez faire nettoyer les vitrages de vos locaux ? Indiquez le nombre de fenêtres ou de vitrines concernées. Précisez leur hauteur et les conditions d’accès dans votre demande.",
+       "photo": "facade",
+       "action": {
+        "texte": "Demander un devis pour mes vitres",
+        "lien": "devis.html"
+       }
+      },
+      {
+       "ancre": "commerces",
+       "titre": "Nettoyage d'espaces de vente",
+       "texte": "Pour votre commerce à Annecy, précisez la surface de vente à entretenir. Distinguez les espaces ouverts au public des réserves. Indiquez également les contraintes liées aux horaires d’ouverture.",
+       "photo": "boutique",
+       "action": {
+        "texte": "Demander un devis pour mon commerce",
+        "lien": "devis.html"
+       }
+      },
+      {
+       "ancre": "conciergerie",
+       "titre": "Conciergerie d'entreprise",
+       "texte": "Quels services recherchez-vous pour votre entreprise ? Décrivez les besoins de vos salariés et le lieu concerné. Précisez si votre demande est ponctuelle ou régulière.",
+       "photo": "hall",
+       "action": {
+        "texte": "Décrire mon besoin en conciergerie",
+        "lien": "devis.html"
+       }
+      },
+      {
+       "ancre": "chantier",
+       "titre": "Nettoyage en fin de chantier",
+       "texte": "Vos travaux se terminent à Annecy ou dans les environs ? Indiquez les pièces concernées et la nature des travaux réalisés. Si vous connaissez la date de remise des clés, ajoutez-la à votre demande.",
+       "action": {
+        "texte": "Demander un devis de fin de chantier",
+        "lien": "devis.html"
+       }
+      },
+      {
+       "ancre": "parkings",
+       "titre": "Nettoyage et entretien de parkings",
+       "texte": "Précisez si votre parking est couvert ou en plein air. Indiquez sa superficie ou le nombre de places. Pensez à signaler les restrictions d’accès et les périodes de forte occupation.",
+       "photo": "parking",
+       "action": {
+        "texte": "Demander un devis pour mon parking",
+        "lien": "devis.html"
+       }
+      },
+      {
+       "ancre": "exterieurs",
+       "titre": "Nettoyage piscine et espace vert",
+       "texte": "Votre demande concerne la piscine, le jardin ou les deux ? Indiquez les surfaces à entretenir et les travaux souhaités. Eternel Nettoyage propose également les prestations suivantes :",
+       "points": [
+        "Tonte de pelouse",
+        "Taille de haies"
+       ],
+       "photo": "exterieurs",
+       "action": {
+        "texte": "Demander un devis pour mes extérieurs",
+        "lien": "devis.html"
+       }
+      }
+     ]
+    },
+    {
+     "type": "questions",
+     "titre": "Avant de choisir une prestation",
+     "elements": [
+      {
+       "question": "Puis-je demander le nettoyage des bureaux et des vitres ensemble ?",
+       "reponse": "Vous pouvez préciser les deux besoins dans votre demande de devis. Indiquez séparément la surface des bureaux et les vitrages concernés."
+      },
+      {
+       "question": "Eternel Nettoyage intervient-elle dans ma commune ?",
+       "reponse": "Consultez les [secteurs d’intervention](index.html#secteurs). Pour une autre commune, indiquez son nom et son code postal dans votre demande."
+      },
+      {
+       "question": "Comment connaître le prix de l’entretien de mes locaux ?",
+       "reponse": "Eternel Nettoyage propose un [devis gratuit et personnalisé](devis.html). Décrivez les espaces concernés et la fréquence souhaitée."
+      }
+     ]
+    }
+   ]
+  },
+  "devis.html": {
+   "file": "devis.html",
+   "titre": "Simulateur de devis gratuit à Annecy | Eternel Nettoyage",
+   "description": "Préparez une demande de devis gratuit pour vos bureaux, vitres, commerces, parkings ou espaces verts à Annecy. Précisez vos besoins et votre commune.",
+   "sections": [
+    {
+     "type": "entete",
+     "titre": "Simulateur de devis",
+     "texte": "Décrivez les espaces à entretenir pour demander un devis gratuit et personnalisé. Aucun prix n’est calculé en ligne."
+    },
+    {
+     "type": "devis",
+     "ancre": "demande",
+     "titre": "Quelle prestation vous intéresse ?",
+     "texte": "Cette maquette non officielle est réservée aux essais. Utilisez des coordonnées fictives.",
+     "contact": true,
+     "etapes": [
+      {
+       "nom": "Prestation",
+       "question": "Que souhaitez-vous faire nettoyer ou entretenir ?",
+       "choix": [
+        "Nettoyage et entretien de bureaux",
+        "Lavage de vitres",
+        "Nettoyage d'espaces de vente",
+        "Conciergerie d'entreprise",
+        "Nettoyage en fin de chantier",
+        "Nettoyage et entretien de parkings",
+        "Nettoyage piscine et espace vert"
+       ]
+      },
+      {
+       "nom": "Besoin",
+       "question": "Quels espaces sont concernés ?",
+       "champs": [
+        {
+         "nom": "Votre message",
+         "type": "textarea",
+         "requis": true,
+         "placeholder": "Précisez la surface, les pièces concernées et la fréquence souhaitée."
+        }
+       ]
+      },
+      {
+       "nom": "Lieu",
+       "question": "Où se trouvent les locaux ?",
+       "champs": [
+        {
+         "nom": "Société",
+         "type": "texte",
+         "requis": false
+        },
+        {
+         "nom": "Code Postal",
+         "type": "texte",
+         "requis": true
+        },
+        {
+         "nom": "Commune",
+         "type": "texte",
+         "requis": false
+        }
+       ]
+      },
+      {
+       "nom": "Coordonnées",
+       "question": "Comment vous répondre ?",
+       "champs": [
+        {
+         "nom": "Nom",
+         "type": "texte",
+         "requis": true
+        },
+        {
+         "nom": "E-mail",
+         "type": "email",
+         "requis": true
+        },
+        {
+         "nom": "Téléphone",
+         "type": "telephone",
+         "requis": false
+        },
+        {
+         "nom": "J'autorise ce site ainsi que SWOAX France (Econeto) à conserver mes données personnelles transmises via ce formulaire.",
+         "type": "checkbox",
+         "requis": true
+        }
+       ]
+      }
+     ],
+     "bouton": "Tester la demande de devis"
+    },
+    {
+     "type": "scene",
+     "ancre": "conditions",
+     "html": "<div class=\"mentions\"><h2>Utilisation de vos coordonnées</h2><p>En renseignant votre numéro, vous acceptez d'être contacté(e) uniquement pour le traitement de votre demande (rappel, devis ou information). Cela ne constitue pas un consentement à une prospection commerciale téléphonique ultérieure.</p><details><summary>Conditions d’utilisation du formulaire d’origine</summary><div><p>Depuis le 11 août 2026, le démarchage téléphonique des consommateurs est soumis à un consentement préalable (loi du 30 juin 2025) ; le service Bloctel a pris fin.</p><p>Usage réservé : Ce formulaire est strictement dédié à nos clients. Conformément à l'Art. L34-5 du CPCE et à l'Art. 21 du RGPD, nous nous opposons à toute prospection commerciale. Tout abus sera signalé par SWOAX France et l'entreprise destinataire auprès de la CNIL et de Signal-Spam.</p><p>La politique de gestion des données personnelles est accessible dans la rubrique « Vie privée » du <a href=\"https://www.eternel-nettoyage.fr\">site officiel d’Eternel Nettoyage</a>.</p></div></details></div>",
+     "css": "&{padding:2rem 6vw 3rem;background:var(--fond-2)}.mentions{max-width:50rem;margin:auto;border-left:2px solid var(--accent);padding-left:clamp(1rem,3vw,2.4rem)}h2{font-size:clamp(1.35rem,2.6vw,2.2rem);line-height:1.15;margin:0 0 1rem}p{font-size:1rem;line-height:1.65;margin:.8rem 0;max-width:68ch}details{margin-top:1.2rem;border-top:1px solid var(--ligne)}summary{cursor:pointer;padding:1rem 0;font-weight:600;line-height:1.4}summary:focus-visible,a:focus-visible{outline:2px solid currentColor;outline-offset:4px}a{text-decoration:underline;text-underline-offset:.2em}"
+    },
+    {
+     "type": "questions",
+     "titre": "Questions sur le devis",
+     "elements": [
+      {
+       "question": "La demande de devis est-elle gratuite ?",
+       "reponse": "Oui. Eternel Nettoyage propose un devis gratuit et personnalisé."
+      },
+      {
+       "question": "Que préciser si je ne connais pas la surface exacte ?",
+       "reponse": "Décrivez les pièces et leur usage. Pour un parking, vous pouvez indiquer le nombre de places. Pour des vitres, précisez leur nombre et leur hauteur."
+      },
+      {
+       "question": "Comment faire une demande réelle ?",
+       "reponse": "Utilisez le formulaire du [site officiel d’Eternel Nettoyage](https://www.eternel-nettoyage.fr) ou appelez le [09 70 70 75 91](tel:0970707591)."
+      },
+      {
+       "question": "Où adresser une candidature ?",
+       "reponse": "Dans le [formulaire de contact](contact.html), choisissez « Recherche d'emploi / travail » plutôt qu’une demande de devis."
+      }
+     ]
+    }
+   ]
+  },
+  "articles.html": {
+   "file": "articles.html",
+   "titre": "Derniers articles sur le nettoyage à Annecy | Eternel Nettoyage",
+   "description": "Retrouvez les articles d’Eternel Nettoyage sur l’entretien des bureaux à Annecy, le lavage de vitres et le nettoyage en fin de chantier.",
+   "sections": [
+    {
+     "type": "entete",
+     "titre": "Derniers articles",
+     "texte": "Bureaux, vitres et fin de chantier : les publications d’Eternel Nettoyage à Annecy."
+    },
+    {
+     "type": "scene",
+     "ancre": "article-bureaux",
+     "html": "<div class=\"lecture\"><figure data-entre=\"ouvre\"><img data-photo=\"bureaux\" alt=\"Bureaux lumineux séparés par des lames verticales, avec un sol gris clair\"></figure><div class=\"feuillet\"><details open><summary><h2>Pourquoi choisir un service de nettoyage professionnel pour vos bureaux à Annecy ?</h2><span class=\"ouvrir\">Lire l’article</span><span class=\"fermer\">Replier l’article</span></summary><div class=\"corps\"><h3>Importance du nettoyage professionnel</h3><p>Le nettoyage professionnel des bureaux est essentiel pour maintenir un environnement de travail sain et productif. Un espace propre réduit les risques de maladies et améliore le moral des employés.</p><h3>Services proposés par Eternel Nettoyage</h3><p>À Annecy, Eternel Nettoyage propose des services de nettoyage et d'entretien de bureaux adaptés à vos besoins. Que vous ayez un petit bureau ou un grand espace de travail, nous avons les solutions pour vous.</p><h3>Exemples concrets</h3><p>Nous intervenons dans des bureaux de toutes tailles, de la petite entreprise locale aux grandes sociétés. Une intervention typique peut durer de 2 à 4 heures, selon la taille et les besoins spécifiques de votre espace.</p><h3>Avantages pour votre entreprise</h3><ul><li>Amélioration de l'image de votre entreprise</li><li>Augmentation de la productivité des employés</li><li>Réduction des risques de maladies</li></ul><p>Pour un devis gratuit et personnalisé, contactez Eternel Nettoyage à Annecy.</p><a class=\"btn\" href=\"devis.html\">Demander un devis gratuit</a></div></details></div></div>",
+     "css": "&{padding:0 6vw clamp(3rem,8vw,8rem);background:var(--fond)}.lecture{max-width:88rem;margin:auto;display:grid;align-items:start}figure{margin:0 -6vw;overflow:hidden}img{width:100%;aspect-ratio:1.6;display:block;object-fit:cover}.feuillet{background:var(--fond);position:relative;margin:-2rem 0 0;padding:1.6rem 1rem 0 0;border-top:3px solid var(--accent)}summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}summary:focus-visible{outline:2px solid currentColor;outline-offset:6px}h2{font-family:var(--titre);font-size:clamp(1.8rem,3.3vw,3.8rem);line-height:1.1;letter-spacing:-.035em;margin:0 0 1rem;text-wrap:balance}summary span{font-size:1rem;text-decoration:underline;text-underline-offset:.3em}.fermer,details[open] .ouvrir{display:none}details[open] .fermer{display:inline}.corps{max-width:62ch}h3{font-size:1.2rem;margin:1.8rem 0 .45rem;line-height:1.3}p,li{font-size:1.04rem;line-height:1.65}p{margin:.5rem 0 1rem}ul{padding-left:1.2rem;margin:.4rem 0 1.5rem}.btn{margin-top:.5rem}@media(min-width:52rem){.lecture{grid-template-columns:42% 58%}figure{position:sticky;top:7rem;margin:0}img{aspect-ratio:4/5;max-height:75svh}.feuillet{margin:3rem 0 0 -2rem;padding:clamp(2rem,4vw,5rem);padding-right:0}}"
+    },
+    {
+     "type": "scene",
+     "ancre": "archives",
+     "html": "<div class=\"journal\"><h2>Les publications de 2026</h2><div class=\"filtres\" role=\"group\" aria-label=\"Filtrer les titres par sujet\"><label><input type=\"radio\" name=\"sujet\" value=\"tous\" checked>Tout</label><label><input type=\"radio\" name=\"sujet\" value=\"bureaux\">Bureaux</label><label><input type=\"radio\" name=\"sujet\" value=\"vitres\">Vitres</label><label><input type=\"radio\" name=\"sujet\" value=\"chantier\">Fin de chantier</label></div><div class=\"liste\"><div class=\"bureau\"><span>21/12/2026 14:04</span><h3>Service de nettoyage professionnel à Annecy : Propreté écologique garantie pour vos bureaux</h3></div><div class=\"bureau\"><span>07/12/2026 16:44</span><h3>Comment préparer un nettoyage de bureaux à Annecy : la checklist essentielle</h3></div><div class=\"bureau\"><span>23/11/2026 20:58</span><h3>Annecy : Gagnez du temps avec un nettoyage de bureaux efficace</h3></div><div class=\"bureau vitre\"><span>10/11/2026 01:23</span><h3>Nettoyage de bureaux ou nettoyage de vitres : que choisir pour une propreté optimale à Annecy ?</h3></div><div class=\"bureau\"><span>27/10/2026 01:24</span><h3>Annecy : 5 obligations légales pour un nettoyage de bureaux optimal</h3></div><div class=\"general\"><span>13/10/2026 01:11</span><h3>Entreprise de nettoyage à Annecy : Cadre légal et obligations pour un entretien optimal</h3></div><div class=\"general\"><span>29/09/2026 03:41</span><h3>Service de nettoyage professionnel à Annecy : Zones à risque et protocoles pour un environnement sain</h3></div><div class=\"bureau\"><span>15/09/2026 00:23</span><h3>Quand faire appel à un service de nettoyage de bureaux à Annecy ? - Erreurs courantes à éviter</h3></div><div class=\"bureau\"><span>01/09/2026 00:43</span><h3>Nettoyage de Bureaux à Annecy : Fréquence d'Entretien Optimale pour un Environnement Sain</h3></div><div class=\"bureau\"><span>17/08/2026 19:04</span><h3>Entreprise de nettoyage à Annecy : Zones à risque et protocoles pour un nettoyage de bureaux optimal</h3></div><div class=\"bureau\"><span>03/08/2026 18:37</span><h3>5 étapes clés pour un nettoyage de bureaux à Annecy : délais et planning d'intervention</h3></div><div class=\"bureau\"><span>20/07/2026 21:32</span><h3>5 erreurs courantes à éviter pour un nettoyage de bureaux dans le secteur d'Annecy</h3></div><div class=\"chantier\"><span>06/07/2026 15:40</span><h3>Nettoyage de Fin de Chantier - Comparatif des Techniques autour d'Annecy</h3></div><div class=\"chantier\"><span>22/06/2026 14:19</span><h3>Entreprise de nettoyage à Annecy : efficacité et méthodes pour un nettoyage de fin de chantier</h3></div><div class=\"bureau\"><span>08/06/2026 17:59</span><h3>Comment optimiser le nettoyage de bureaux - Annecy - Entretien - Methode</h3></div><div class=\"bureau\"><span>25/05/2026 22:07</span><h3>Zoom sur le nettoyage de bureaux - Annecy - Entretien - Methode</h3></div><div class=\"bureau\"><span>11/05/2026 22:15</span><h3>Entreprise de nettoyage à Annecy : efficacité et méthodes pour un nettoyage de bureaux optimal</h3></div><div class=\"bureau\"><span>27/04/2026 18:12</span><h3>Société de propreté à Annecy : organisation et frequence du nettoyage de bureaux</h3></div><div class=\"general\"><span>13/04/2026 20:46</span><h3>Service de nettoyage professionnel à Annecy : efficacité et gain de temps</h3></div><div class=\"vitre\"><span>30/03/2026 23:31</span><h3>Comment une entreprise de nettoyage à Annecy assure-t-elle le nettoyage de vitres ?</h3></div></div><p>Pour consulter les articles complets, retrouvez la rubrique « Derniers articles » sur le <a href=\"https://www.eternel-nettoyage.fr\">site officiel d’Eternel Nettoyage</a>.</p></div>",
+     "css": "&{background:#242829;color:#faf8f3;padding:clamp(3rem,7vw,7rem) 6vw}.journal{max-width:78rem;margin:auto}h2{font-family:var(--titre);font-size:clamp(2rem,5vw,5.2rem);line-height:1.05;letter-spacing:-.04em;margin:0 0 1.6rem}.filtres{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;margin:0 0 1.8rem}.filtres label{position:relative;display:inline-flex;align-items:center;min-height:44px;cursor:pointer;border-bottom:2px solid transparent;color:#e2e3df;font-size:1rem;transition:color .2s,border-color .2s}.filtres input{position:absolute;width:1px;height:1px;clip-path:inset(50%)}.filtres label:has(input:checked){color:#efd19a;border-color:#d0ad6f}.filtres label:hover{color:#efd19a}.filtres label:has(input:focus-visible){outline:2px solid #efd19a;outline-offset:4px}.liste{border-top:1px solid #77776e}.liste>div{display:grid;align-items:baseline;gap:.5rem;padding:1.35rem 0;border-bottom:1px solid #515655}.liste span{color:#d9c49c;font-size:.9rem;line-height:1.5;font-variant-numeric:tabular-nums}.liste h3{font-family:var(--titre);font-weight:500;font-size:clamp(1.1rem,1.8vw,1.75rem);line-height:1.3;max-width:52ch;margin:0;text-wrap:pretty}.journal:has(input[value=bureaux]:checked) .liste>div:not(.bureau),.journal:has(input[value=vitres]:checked) .liste>div:not(.vitre),.journal:has(input[value=chantier]:checked) .liste>div:not(.chantier){display:none}p{max-width:60ch;font-size:1rem;line-height:1.6;margin:2.5rem 0 0}p a{color:#efd19a;text-decoration:underline;text-underline-offset:.25em}@media(min-width:52rem){.liste>div{grid-template-columns:13rem 1fr;gap:2rem;padding:1.7rem 0}.liste span{font-size:1rem}.filtres{gap:2rem}}"
+    }
+   ]
+  },
+  "contact.html": {
+   "file": "contact.html",
+   "titre": "Nous contacter | Eternel Nettoyage à Annecy",
+   "description": "Contactez Eternel Nettoyage à Annecy pour un devis gratuit, une candidature ou une autre demande. Retrouvez nos coordonnées et demandez un rappel.",
+   "sections": [
+    {
+     "type": "entete",
+     "titre": "Nous contacter",
+     "texte": "Pour un devis gratuit et personnalisé, contactez Eternel Nettoyage à Annecy.\nVous préférez en parler par téléphone ? [Être rappelé](contact.html#rappel)"
+    },
+    {
+     "type": "formulaire",
+     "ancre": "formulaire",
+     "titre": "Formulaire de contact",
+     "texte": "Choisissez le type de demande qui vous concerne.\nLes champs marqués d’un astérisque sont obligatoires.\n\nEn renseignant votre numéro, vous acceptez d’être contacté(e) uniquement pour le traitement de votre demande (rappel, devis ou information). Cela ne constitue pas un consentement à une prospection commerciale téléphonique ultérieure.\n\n[Utilisation de vos données personnelles](contact.html#confidentialite)",
+     "champs": [
+      {
+       "nom": "Type de demande",
+       "type": "choix",
+       "options": [
+        "Demande de devis",
+        "Recherche d'emploi / travail",
+        "Autre demande"
+       ],
+       "requis": true
+      },
+      {
+       "nom": "Société",
+       "type": "texte",
+       "requis": false
+      },
+      {
+       "nom": "Nom",
+       "type": "texte",
+       "requis": true
+      },
+      {
+       "nom": "Téléphone",
+       "type": "telephone",
+       "requis": false
+      },
+      {
+       "nom": "E-mail",
+       "type": "email",
+       "requis": true
+      },
+      {
+       "nom": "Code postal",
+       "type": "texte",
+       "requis": true
+      },
+      {
+       "nom": "Commune",
+       "type": "texte",
+       "requis": false
+      },
+      {
+       "nom": "Votre message",
+       "type": "message",
+       "requis": true
+      },
+      {
+       "nom": "J’autorise ce site ainsi que SWOAX France (Econeto) à conserver mes données personnelles transmises via ce formulaire.",
+       "type": "checkbox",
+       "requis": false
+      }
+     ],
+     "bouton": "Envoyer",
+     "contact": true
+    },
+    {
+     "type": "rappel",
+     "ancre": "rappel",
+     "titre": "Être rappelé",
+     "bouton": "Valider"
+    },
+    {
+     "type": "questions",
+     "ancre": "confidentialite",
+     "titre": "Vos coordonnées et vos données personnelles",
+     "elements": [
+      {
+       "question": "À quoi sert mon numéro de téléphone ?",
+       "reponse": "En renseignant votre numéro, vous acceptez d’être contacté(e) uniquement pour le traitement de votre demande (rappel, devis ou information). Cela ne constitue pas un consentement à une prospection commerciale téléphonique ultérieure."
+      },
+      {
+       "question": "Qui peut conserver mes données personnelles ?",
+       "reponse": "Le formulaire vous permet d’autoriser le site d’Eternel Nettoyage ainsi que SWOAX France (Econeto) à conserver les données personnelles que vous transmettez."
+      },
+      {
+       "question": "Puis-je utiliser ce formulaire pour une proposition commerciale ?",
+       "reponse": "Conformément à l’Art. L34-5 du CPCE et à l’Art. 21 du RGPD, nous nous opposons à toute prospection commerciale. Tout abus sera signalé par SWOAX France et l’entreprise destinataire auprès de la CNIL et de Signal-Spam."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "photos": [
+  "images/bureaux.svg (1280 x 853) : Bureaux lumineux séparés par des lames verticales, sol gris clair. [banque Pixabay : designerscircle (Pixabay)]",
+  "images/facade.svg (720 x 1280) : Des professionnels sur cordes nettoient une façade vitrée. [banque Pixabay : ChiemSeherin (Pixabay)]",
+  "images/parking.svg (1280 x 960) : Allée dégagée d’un parking souterrain avec voitures stationnées. [banque Pixabay : Hans (Pixabay)]",
+  "images/boutique.svg (853 x 1280) : Vêtements pliés dans des étagères en bois sombre éclairées. [banque Pixabay : StockSnap (Pixabay)]",
+  "images/exterieurs.svg (1280 x 853) : Piscine extérieure bordée d’une terrasse en bois et de végétation. [banque Pixabay : Engin_Akyurt (Pixabay)]",
+  "images/hall.svg (1280 x 839) : Hall lumineux aux reflets dorés, sol poli et portiques métalliques. [banque Pixabay : 1139623 (Pixabay)]",
+  "images/annecy.svg (1280 x 960) : Eau turquoise du lac d’Annecy, rive arborée et montagnes. [banque Pixabay : JACLOU-DL (Pixabay)]"
+ ],
+ "articles": [],
+ "pieces": {},
+ "pages": {
+  "index.html": "8255d4b2af544042",
+  "prestations.html": "29cd1831ede3830b",
+  "devis.html": "74aa8742a8f26d09",
+  "articles.html": "8d88486c70b4760a",
+  "contact.html": "8fc0a49a9ff6600d"
+ }
+}
