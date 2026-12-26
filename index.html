@@ -12,74 +12,74 @@
 <link rel="stylesheet" href="biblio/bouton-lame.css">
 <script type="module" src="biblio/pose.js"></script>
 <style>
-.compo-82440071 { background: #111A20; color: #FAF9F6; position: relative; overflow: hidden; }
-.compo-82440071 .visite { max-width: 1640px; margin: auto; padding: clamp(1.7rem,4vw,4.6rem) 5.5%; display: grid; align-items: center; gap: 1.2rem; }
-.compo-82440071 .entree, .compo-82440071 .choix { min-width: 0; position: relative; z-index: 2; }
-.compo-82440071 h1 { font: 600 clamp(2.15rem,9.3vw,4.9rem)/1.01 var(--titre); letter-spacing: -.05em; margin: 0 0 1rem; color: #FAF9F6; overflow-wrap: normal; }
-.compo-82440071 h1 span { display: block; color: #D6B47D; }
-.compo-82440071 .intro { font-size: clamp(1rem,1.4vw,1.25rem); line-height: 1.45; max-width: 35ch; color: #D7DCDB; margin: 0 0 1.3rem; }
-.compo-82440071 .entree .btn { background: #D0AF79; color: #111A20; border-color: #D0AF79; min-height: 3.2rem; font-weight: 600; }
-.compo-82440071 .zone { display: block; width: fit-content; padding: .85rem 0 .25rem; color: #E3C697; text-decoration: underline; text-underline-offset: .3em; font-size: .95rem; }
-.compo-82440071 .choix { padding-top: 1.15rem; border-top: 1px solid #596469; min-height: 10.4rem; max-width: 30rem; }
-.compo-82440071 .fiche { display: none; }
-.compo-82440071 .fiche h2 { color: #FAF9F6; font: 500 clamp(1.45rem,2.4vw,2.2rem)/1.12 var(--titre); letter-spacing: -.035em; margin: 0 0 .55rem; }
-.compo-82440071 .fiche p { color: #C9D2D3; font-size: clamp(.95rem,1.2vw,1.1rem); line-height: 1.5; max-width: 43ch; margin: 0 0 .5rem; }
-.compo-82440071 .fiche a { display: inline-flex; align-items: center; min-height: 2.8rem; gap: .8rem; color: #E3C697; font-weight: 600; text-decoration: underline; text-underline-offset: .3em; }
-.compo-82440071 .fiche a:after { content: ''; width: .55rem; height: .55rem; border-top: 1.5px solid currentColor; border-right: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .25s; }
-.compo-82440071 .fiche a:hover:after { transform: translateX(.3rem) rotate(45deg); }
-.compo-82440071 a:focus-visible { outline: 2px solid white; outline-offset: 5px; }
-.compo-82440071 .visite:has(.bureau input:checked) .fb, .compo-82440071 .visite:has(.piscine input:checked) .fp, .compo-82440071 .visite:has(.vitre input:checked) .fv, .compo-82440071 .visite:has(.travaux input:checked) .fc, .compo-82440071 .visite:has(.magasin input:checked) .fm, .compo-82440071 .visite:has(.accueil input:checked) .fh, .compo-82440071 .visite:has(.garage input:checked) .fg { display: block; animation: compo-82440071-ficheEntree .32s ease-out; }
-@keyframes compo-82440071-ficheEntree { from { opacity: 0; transform: translateY(.6rem); } to { opacity: 1; transform: translateY(0); } }
-.compo-82440071 .maquette { position: relative; isolation: isolate; width: 100%; max-width: 840px; margin: auto; aspect-ratio: 1/1.03; display: grid; align-items: center; perspective: 1200px; }
-.compo-82440071 .alpes { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .55; z-index: -1; transition: opacity .4s; }
-.compo-82440071 .volume { position: relative; width: 84%; height: 86%; margin-left: 7%; transform-origin: 50% 65%; }
-.compo-82440071 .batiment { position: absolute; inset: 0; display: grid; grid-template-rows: 18fr 25fr 23fr 20fr 17fr; gap: clamp(4px,.6vw,10px); background: #252B2E; box-shadow: 0 28px 45px #05090B80; transform: skewY(-3deg); }
-.compo-82440071 .batiment:after { content: ''; position: absolute; left: 100%; top: 18%; width: 9%; bottom: 0; background: repeating-linear-gradient(90deg,#352C29 0 5px,#59483D 5px 7px,#262322 7px 9px); transform: skewY(33deg); transform-origin: left top; z-index: -1; border-top: 3px solid #8F7755; }
-.compo-82440071 .niveau, .compo-82440071 .terrasse { display: flex; position: relative; gap: clamp(4px,.6vw,10px); min-height: 0; background: #20272A; }
-.compo-82440071 .niveau:after, .compo-82440071 .terrasse:after { content: ''; position: absolute; top: 100%; height: clamp(4px,.6vw,10px); width: 103%; left: -1.5%; background: #3C4141; border-top: 1px solid #A18C6B; box-shadow: 0 4px 6px #1118; pointer-events: none; }
-.compo-82440071 .terrasse { background: #111A20; margin-right: 15%; margin-left: 12%; }
-.compo-82440071 .terrasse:before { content: ''; position: absolute; inset: -6% -5% 0 100%; background: #59483D; transform: skewY(30deg); transform-origin: left bottom; }
-.compo-82440071 .garde { position: absolute; bottom: 0; left: 0; right: 0; height: 27%; pointer-events: none; border-top: 1px solid #F1E3C6; background: repeating-linear-gradient(90deg,transparent 0 16%,#E8D7AB88 16% 16.5%); }
-.compo-82440071 .piece { display: block; position: relative; flex: 1; min-width: 0; min-height: 0; cursor: pointer; isolation: isolate; background: #3C3934; transition: transform .38s cubic-bezier(.2,.8,.2,1),box-shadow .38s; }
-.compo-82440071 .piece img, .compo-82440071 .piece svg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; z-index: -2; }
-.compo-82440071 .piece:before { content: ''; position: absolute; inset: 0; background: linear-gradient(112deg,transparent 20%,#fff3 38%,transparent 53%),linear-gradient(0deg,#10192088,transparent 65%); z-index: -1; pointer-events: none; opacity: .5; transition: opacity .35s; }
-.compo-82440071 .volume.vif .piece:before { opacity: 1; }
-.compo-82440071 .maquette:has(.vif) .alpes { opacity: .9; }
-.compo-82440071 .piece:after { content: ''; position: absolute; inset: 0; border: 1px solid #BDB1A04D; box-shadow: inset 0 5px 10px #1116; pointer-events: none; }
-.compo-82440071 .piece input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; z-index: 5; }
-.compo-82440071 .piece:has(input:focus-visible) { outline: 3px solid white; outline-offset: 4px; }
-.compo-82440071 .piece:has(input:checked) { transform: translate(-3.5%,3%) scale(1.035); box-shadow: 7px -4px 0 #8D734F,12px 12px 24px #070B0D99; z-index: 4; }
-.compo-82440071 .piece:has(input:checked):after { border: 2px solid #E0BC83; }
-.compo-82440071 .piece:active { transform: translate(-2%,2%) scale(1.012); }
-.compo-82440071 .bureau { flex: 1.9; }
-.compo-82440071 .travaux { flex: 1.1; }
-.compo-82440071 .vitre img { object-position: 50% 40%; }
-.compo-82440071 .garage img { object-position: 50% 56%; }
-.compo-82440071 .piscine img { object-position: 50% 62%; }
-.compo-82440071 .plaque { position: absolute; bottom: 8%; left: 5%; padding: .32em .55em; background: #111A20ED; color: white; font-size: clamp(.72rem,1.1vw,1rem); font-weight: 500; line-height: 1.15; white-space: nowrap; z-index: 2; transition: background .25s,color .25s; }
-.compo-82440071 .piece:has(input:checked) .plaque { background: #E0BC83; color: #111A20; }
-.compo-82440071 .porte { width: 26%; display: flex; gap: 5%; padding: 5% 4% 0; background: repeating-linear-gradient(90deg,#463C35 0 5px,#55463B 5px 7px); }
-.compo-82440071 .porte span { flex: 1; background: linear-gradient(115deg,#A6BABA,#374247); border-top: 2px solid #D0AF79; }
-.compo-82440071 .sous { margin: 0 -4%; }
-.compo-82440071 .sous:before { content: ''; position: absolute; inset: -5px -8% auto; height: 2px; background: #AC9E85; }
-@media(hover:hover) { .compo-82440071 .piece:hover { transform: translate(-3%,2%) scale(1.025); box-shadow: 6px -4px 0 #8D734F,10px 10px 20px #070B0D90; z-index: 5; }
-.compo-82440071 .zone:hover, .compo-82440071 .fiche a:hover { color: white; } }
-@media(max-width:51.99rem) { .compo-82440071 .visite { gap: .65rem; }
-.compo-82440071 .maquette { max-width: 32rem; aspect-ratio: 1/1.04; }
-.compo-82440071 .volume { height: 88%; }
-.compo-82440071 .plaque { font-size: clamp(.68rem,3vw,.85rem); }
-.compo-82440071 .choix { max-width: none; margin-top: .7rem; }
-.compo-82440071 .intro { margin-bottom: 1rem; }
-.compo-82440071 .zone { padding-top: .75rem; } }
-@media(min-width:52rem) { .compo-82440071 .visite { grid-template-columns: 42fr 58fr; grid-template-rows: auto auto; min-height: min(90svh,980px); column-gap: 3%; row-gap: 2rem; }
-.compo-82440071 .entree { grid-column: 1; grid-row: 1; align-self: end; }
-.compo-82440071 .choix { grid-column: 1; grid-row: 2; align-self: start; }
-.compo-82440071 .maquette { grid-column: 2; grid-row: 1/3; aspect-ratio: 1/1.02; }
-.compo-82440071 h1 { font-size: clamp(2.6rem,4.85vw,5.25rem); } }
-@media(prefers-reduced-motion:reduce) { .compo-82440071 .piece, .compo-82440071 .plaque, .compo-82440071 .piece:before, .compo-82440071 .alpes, .compo-82440071 .fiche a:after { transition: none; }
-.compo-82440071 .visite .choix .fiche { animation: none; }
-.compo-82440071 .volume { transform: none!important; } }
-@media (prefers-reduced-motion: reduce) { .compo-82440071, .compo-82440071 *, .compo-82440071 *::before, .compo-82440071 *::after { animation: none !important; transition: none !important; } }
+.compo-ea9f89d7 { background: #111A20; color: #FAF9F6; position: relative; overflow: hidden; }
+.compo-ea9f89d7 .visite { max-width: 1640px; margin: auto; padding: clamp(1.7rem,4vw,4.6rem) 5.5%; display: grid; align-items: center; gap: 1.2rem; }
+.compo-ea9f89d7 .entree, .compo-ea9f89d7 .choix { min-width: 0; position: relative; z-index: 2; }
+.compo-ea9f89d7 h1 { font: 600 clamp(2.15rem,9.3vw,4.9rem)/1.01 var(--titre); letter-spacing: -.05em; margin: 0 0 1rem; color: #FAF9F6; overflow-wrap: normal; }
+.compo-ea9f89d7 h1 span { display: block; color: #D6B47D; }
+.compo-ea9f89d7 .intro { font-size: clamp(1rem,1.4vw,1.25rem); line-height: 1.45; max-width: 35ch; color: #D7DCDB; margin: 0 0 1.3rem; }
+.compo-ea9f89d7 .entree .btn { background: #D0AF79; color: #111A20; border-color: #D0AF79; min-height: 3.2rem; font-weight: 600; }
+.compo-ea9f89d7 .zone { display: block; width: fit-content; padding: .85rem 0 .25rem; color: #E3C697; text-decoration: underline; text-underline-offset: .3em; font-size: .95rem; }
+.compo-ea9f89d7 .choix { padding-top: 1.15rem; border-top: 1px solid #596469; min-height: 10.4rem; max-width: 30rem; width: 100%; box-sizing: border-box; background: #111A20; }
+.compo-ea9f89d7 .visite .choix>.fiche { display: none; position: relative; inset: auto; width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; margin: 0; padding: 0; background: #111A20!important; color: #FAF9F6; border: 0; border-radius: 0; box-shadow: none; overflow-wrap: break-word; }
+.compo-ea9f89d7 .fiche h2 { color: #FAF9F6; font: 500 clamp(1.45rem,2.4vw,2.2rem)/1.12 var(--titre); letter-spacing: -.035em; margin: 0 0 .55rem; }
+.compo-ea9f89d7 .visite .choix>.fiche>p { color: #DCE5E5; background: #111A20; font-size: clamp(.95rem,1.2vw,1.1rem); line-height: 1.5; max-width: 43ch; margin: 0 0 .5rem; }
+.compo-ea9f89d7 .visite .choix>.fiche>a { display: inline-flex; align-items: center; min-height: 2.8rem; max-width: 100%; gap: .8rem; color: #F0D4A5; background: #111A20; font-weight: 600; text-decoration: underline; text-underline-offset: .3em; }
+.compo-ea9f89d7 .fiche a:after { content: ''; width: .55rem; height: .55rem; border-top: 1.5px solid currentColor; border-right: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .25s; }
+.compo-ea9f89d7 .fiche a:hover:after { transform: translateX(.3rem) rotate(45deg); }
+.compo-ea9f89d7 a:focus-visible { outline: 2px solid white; outline-offset: 5px; }
+.compo-ea9f89d7 .visite:has(.bureau input:checked) .choix>.fb, .compo-ea9f89d7 .visite:has(.piscine input:checked) .choix>.fp, .compo-ea9f89d7 .visite:has(.vitre input:checked) .choix>.fv, .compo-ea9f89d7 .visite:has(.travaux input:checked) .choix>.fc, .compo-ea9f89d7 .visite:has(.magasin input:checked) .choix>.fm, .compo-ea9f89d7 .visite:has(.accueil input:checked) .choix>.fh, .compo-ea9f89d7 .visite:has(.garage input:checked) .choix>.fg { display: block; animation: compo-ea9f89d7-ficheEntree .32s ease-out; }
+@keyframes compo-ea9f89d7-ficheEntree { from { opacity: 0; transform: translateY(.6rem); } to { opacity: 1; transform: translateY(0); } }
+.compo-ea9f89d7 .maquette { position: relative; isolation: isolate; width: 100%; max-width: 840px; margin: auto; aspect-ratio: 1/1.03; display: grid; align-items: center; perspective: 1200px; }
+.compo-ea9f89d7 .alpes { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .55; z-index: -1; transition: opacity .4s; }
+.compo-ea9f89d7 .volume { position: relative; width: 84%; height: 86%; margin-left: 7%; transform-origin: 50% 65%; }
+.compo-ea9f89d7 .batiment { position: absolute; inset: 0; display: grid; grid-template-rows: 18fr 25fr 23fr 20fr 17fr; gap: clamp(4px,.6vw,10px); background: #252B2E; box-shadow: 0 28px 45px #05090B80; transform: skewY(-3deg); }
+.compo-ea9f89d7 .batiment:after { content: ''; position: absolute; left: 100%; top: 18%; width: 9%; bottom: 0; background: repeating-linear-gradient(90deg,#352C29 0 5px,#59483D 5px 7px,#262322 7px 9px); transform: skewY(33deg); transform-origin: left top; z-index: -1; border-top: 3px solid #8F7755; }
+.compo-ea9f89d7 .niveau, .compo-ea9f89d7 .terrasse { display: flex; position: relative; gap: clamp(4px,.6vw,10px); min-height: 0; background: #20272A; }
+.compo-ea9f89d7 .niveau:after, .compo-ea9f89d7 .terrasse:after { content: ''; position: absolute; top: 100%; height: clamp(4px,.6vw,10px); width: 103%; left: -1.5%; background: #3C4141; border-top: 1px solid #A18C6B; box-shadow: 0 4px 6px #1118; pointer-events: none; }
+.compo-ea9f89d7 .terrasse { background: #111A20; margin-right: 15%; margin-left: 12%; }
+.compo-ea9f89d7 .terrasse:before { content: ''; position: absolute; inset: -6% -5% 0 100%; background: #59483D; transform: skewY(30deg); transform-origin: left bottom; }
+.compo-ea9f89d7 .garde { position: absolute; bottom: 0; left: 0; right: 0; height: 27%; pointer-events: none; border-top: 1px solid #F1E3C6; background: repeating-linear-gradient(90deg,transparent 0 16%,#E8D7AB88 16% 16.5%); }
+.compo-ea9f89d7 .piece { display: block; position: relative; flex: 1; min-width: 0; min-height: 0; cursor: pointer; isolation: isolate; background: #3C3934; transition: transform .38s cubic-bezier(.2,.8,.2,1),box-shadow .38s; }
+.compo-ea9f89d7 .piece img, .compo-ea9f89d7 .piece svg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; z-index: -2; }
+.compo-ea9f89d7 .piece:before { content: ''; position: absolute; inset: 0; background: linear-gradient(112deg,transparent 20%,#fff3 38%,transparent 53%),linear-gradient(0deg,#10192088,transparent 65%); z-index: -1; pointer-events: none; opacity: .5; transition: opacity .35s; }
+.compo-ea9f89d7 .volume.vif .piece:before { opacity: 1; }
+.compo-ea9f89d7 .maquette:has(.vif) .alpes { opacity: .9; }
+.compo-ea9f89d7 .piece:after { content: ''; position: absolute; inset: 0; border: 1px solid #BDB1A04D; box-shadow: inset 0 5px 10px #1116; pointer-events: none; }
+.compo-ea9f89d7 .piece input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; z-index: 5; }
+.compo-ea9f89d7 .piece:has(input:focus-visible) { outline: 3px solid white; outline-offset: 4px; }
+.compo-ea9f89d7 .piece:has(input:checked) { transform: translate(-3.5%,3%) scale(1.035); box-shadow: 7px -4px 0 #8D734F,12px 12px 24px #070B0D99; z-index: 4; }
+.compo-ea9f89d7 .piece:has(input:checked):after { border: 2px solid #E0BC83; }
+.compo-ea9f89d7 .piece:active { transform: translate(-2%,2%) scale(1.012); }
+.compo-ea9f89d7 .bureau { flex: 1.9; }
+.compo-ea9f89d7 .travaux { flex: 1.1; }
+.compo-ea9f89d7 .vitre img { object-position: 50% 40%; }
+.compo-ea9f89d7 .garage img { object-position: 50% 56%; }
+.compo-ea9f89d7 .piscine img { object-position: 50% 62%; }
+.compo-ea9f89d7 .plaque { position: absolute; bottom: 8%; left: 5%; padding: .32em .55em; background: #111A20ED; color: white; font-size: clamp(.72rem,1.1vw,1rem); font-weight: 500; line-height: 1.15; white-space: nowrap; z-index: 2; transition: background .25s,color .25s; }
+.compo-ea9f89d7 .piece:has(input:checked) .plaque { background: #E0BC83; color: #111A20; }
+.compo-ea9f89d7 .porte { width: 26%; display: flex; gap: 5%; padding: 5% 4% 0; background: repeating-linear-gradient(90deg,#463C35 0 5px,#55463B 5px 7px); }
+.compo-ea9f89d7 .porte span { flex: 1; background: linear-gradient(115deg,#A6BABA,#374247); border-top: 2px solid #D0AF79; }
+.compo-ea9f89d7 .sous { margin: 0 -4%; }
+.compo-ea9f89d7 .sous:before { content: ''; position: absolute; inset: -5px -8% auto; height: 2px; background: #AC9E85; }
+@media(hover:hover) { .compo-ea9f89d7 .piece:hover { transform: translate(-3%,2%) scale(1.025); box-shadow: 6px -4px 0 #8D734F,10px 10px 20px #070B0D90; z-index: 5; }
+.compo-ea9f89d7 .zone:hover, .compo-ea9f89d7 .visite .choix>.fiche>a:hover { color: white; } }
+@media(max-width:51.99rem) { .compo-ea9f89d7 .visite { gap: .65rem; }
+.compo-ea9f89d7 .maquette { max-width: 32rem; aspect-ratio: 1/1.04; }
+.compo-ea9f89d7 .volume { height: 88%; }
+.compo-ea9f89d7 .plaque { font-size: clamp(.68rem,3vw,.85rem); }
+.compo-ea9f89d7 .choix { max-width: none; margin-top: .7rem; }
+.compo-ea9f89d7 .intro { margin-bottom: 1rem; }
+.compo-ea9f89d7 .zone { padding-top: .75rem; } }
+@media(min-width:52rem) { .compo-ea9f89d7 .visite { grid-template-columns: minmax(0,42fr) minmax(0,58fr); grid-template-rows: auto auto; min-height: min(90svh,980px); column-gap: 3%; row-gap: 2rem; }
+.compo-ea9f89d7 .entree { grid-column: 1; grid-row: 1; align-self: end; }
+.compo-ea9f89d7 .choix { grid-column: 1; grid-row: 2; align-self: start; }
+.compo-ea9f89d7 .maquette { grid-column: 2; grid-row: 1/3; aspect-ratio: 1/1.02; }
+.compo-ea9f89d7 h1 { font-size: clamp(2.6rem,4.85vw,5.25rem); } }
+@media(prefers-reduced-motion:reduce) { .compo-ea9f89d7 .piece, .compo-ea9f89d7 .plaque, .compo-ea9f89d7 .piece:before, .compo-ea9f89d7 .alpes, .compo-ea9f89d7 .fiche a:after { transition: none; }
+.compo-ea9f89d7 .visite .choix .fiche { animation: none!important; }
+.compo-ea9f89d7 .volume { transform: none!important; } }
+@media (prefers-reduced-motion: reduce) { .compo-ea9f89d7, .compo-ea9f89d7 *, .compo-ea9f89d7 *::before, .compo-ea9f89d7 *::after { animation: none !important; transition: none !important; } }
 .compo-cb34a367 { background: #111A20; color: white; }
 .compo-cb34a367 .baie { height: calc(100svh - 5rem); position: relative; overflow: hidden; isolation: isolate; background: #516D77; }
 .compo-cb34a367 .baie>img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 53%; z-index: -3; }
@@ -199,7 +199,7 @@
 </div>
 </header>
 <main>
-<section class="compo compo-82440071" id="immeuble">
+<section class="compo compo-ea9f89d7" id="immeuble">
 <div class="visite"><div class="entree"><h1 data-entre="mots">Nettoyage professionnel <span>à Annecy</span></h1><p class="intro">Du parking à la terrasse, choisissez l’espace à nettoyer dans l’immeuble.</p><a class="btn" href="devis.html">Demander un devis gratuit</a><a class="zone" href="index.html#secteurs">Vérifier ma commune</a></div><div class="maquette" data-entre="non"><svg class="alpes" viewBox="0 0 760 720" fill="none" aria-hidden="true"><circle cx="565" cy="112" r="83" fill="#C5A16A" fill-opacity=".08" stroke="#C5A16A"></circle><path d="M0 242L61 198 94 208 170 144 199 165 246 111 275 139 306 124 358 182 406 173 470 112 512 130 556 78 600 99 628 75 687 130 760 151" stroke="#C5A16A" stroke-width="1.5"></path><path d="M0 260L88 226 125 232 197 190 261 203 358 178 457 216 549 163 596 173 668 138 760 180M0 274H760M0 281H760M0 289H760" stroke="#82969B"></path><path d="M16 614H749M16 621H749M44 40V670M38 40H50M38 614H50M38 670H50" stroke="#859397" stroke-dasharray="3 6"></path></svg><div class="volume" data-geste="suit"><div class="batiment"><div class="terrasse"><label class="piece piscine"><input type="radio" name="local" aria-label="Piscine et espaces verts"><img src="images/exterieurs.svg" alt="Piscine bordée de bois et de végétation" width="1280" height="853"><span class="plaque">Piscine et jardin</span></label><div class="garde" aria-hidden="true"></div></div><div class="niveau haut"><label class="piece bureau"><input type="radio" name="local" checked="" aria-label="Bureaux"><img src="images/bureaux.svg" alt="Bureaux lumineux séparés par des lames verticales" width="1280" height="853"><span class="plaque">Bureaux</span></label><label class="piece vitre"><input type="radio" name="local" aria-label="Vitres"><img src="images/facade.svg" alt="Lavage d’une façade vitrée sur cordes" width="720" height="1280"><span class="plaque">Vitres</span></label></div><div class="niveau milieu"><label class="piece travaux"><input type="radio" name="local" aria-label="Fin de chantier"><svg viewBox="0 0 250 135" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#B3ADA1" d="M0 0H250V135H0Z"></path><path fill="#E3DDD0" d="M0 0H250L218 20H28Z"></path><path fill="#D4CABB" d="M28 20H218V100H28Z"></path><path fill="#948B7F" d="M0 135L28 100H218L250 135Z"></path><path fill="#EDF3EF" d="M109 25H211V98H109Z"></path><path fill="#A5B9BB" d="M109 73L133 58 151 66 178 42 211 60V98H109Z"></path><path stroke="#4B4943" stroke-width="3" d="M109 25H211V98H109ZM160 25V98M109 57H211"></path><path stroke="#5C5346" stroke-width="4" fill="none" d="M44 105L67 24 91 105M60 43H74M56 58H78M52 73H82M48 88H86"></path><path fill="#F0E6D5" d="M118 103H174V109H118ZM128 112H188V118H128Z"></path><path fill="#6A6257" d="M187 94H207L204 110H190Z"></path><path stroke="#E0D3B9" stroke-width="2" d="M15 130L37 103M227 132L210 103M87 130L94 103"></path></svg><span class="plaque">Fin de chantier</span></label><label class="piece magasin"><input type="radio" name="local" aria-label="Espaces de vente"><img src="images/boutique.svg" alt="Rayonnages en bois sombre d’une boutique de vêtements" width="853" height="1280"><span class="plaque">Boutique</span></label></div><div class="niveau rez"><label class="piece accueil"><input type="radio" name="local" aria-label="Conciergerie d’entreprise"><img src="images/hall.svg" alt="Hall d’entrée aux reflets dorés" width="1280" height="839"><span class="plaque">Conciergerie</span></label><div class="porte" aria-hidden="true"><span></span><span></span><span></span></div></div><div class="niveau sous"><label class="piece garage"><input type="radio" name="local" aria-label="Parkings"><img src="images/parking.svg" alt="Allée d’un parking souterrain" width="1280" height="960"><span class="plaque">Parking</span></label></div></div></div></div><div class="choix" aria-live="polite"><div class="fiche fb"><h2>Entretien de bureaux</h2><p>Une intervention dure généralement de 2 à 4 heures, selon la surface et vos besoins.</p><a href="prestations.html#bureaux">Voir l’entretien des bureaux</a></div><div class="fiche fp"><h2>Piscine et espaces verts</h2><p>Pour le jardin, vous pouvez demander la tonte de la pelouse ou la taille des haies.</p><a href="prestations.html#exterieurs">Voir l’entretien des extérieurs</a></div><div class="fiche fv"><h2>Lavage de vitres</h2><p>Comptez les fenêtres et les vitrines. Notez leur hauteur et les conditions d’accès.</p><a href="prestations.html#vitres">Voir le lavage de vitres</a></div><div class="fiche fc"><h2>Fin de chantier</h2><p>Précisez les travaux réalisés et la date prévue pour la remise des clés.</p><a href="prestations.html#chantier">Voir le nettoyage après travaux</a></div><div class="fiche fm"><h2>Espaces de vente</h2><p>Distinguez la surface de la boutique de celle des réserves.</p><a href="prestations.html#commerces">Voir le nettoyage des commerces</a></div><div class="fiche fh"><h2>Conciergerie d’entreprise</h2><p>Quels services vos salariés souhaitent-ils sur leur lieu de travail ?</p><a href="prestations.html#conciergerie">Voir la conciergerie</a></div><div class="fiche fg"><h2>Entretien de parkings</h2><p>Le nombre de places permet de décrire le parking si vous ignorez sa superficie.</p><a href="prestations.html#parkings">Voir le nettoyage des parkings</a></div></div></div>
 </section>
 
