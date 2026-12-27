@@ -1006,6 +1006,25 @@
     addEventListener("load", fit);
   });
 
+  /* Logo en relief (body.relief) : des copies de l'image empilées en profondeur lui donnent une tranche ;
+     elle pivote au défilement et revient de face. Sans image de logo ou sans animation, rien ne change. */
+  const flat = document.body.classList.contains("relief") && !calm && $(".site-header .brand img, main .logo img");
+  if (flat) {
+    const holder = el("span", { className: "relief-logo" }), turn = el("span");
+    flat.replaceWith(holder);
+    holder.append(turn);
+    turn.append(flat);
+    for (let i = 1; i <= 9; i++) {
+      const copy = flat.cloneNode();
+      copy.alt = "";
+      copy.style.transform = `translateZ(${-i * 1.6}px)`;
+      turn.append(copy);
+    }
+    const spin = () => (turn.style.transform = `rotateY(${(Math.sin(scrollY / 260) * 34).toFixed(2)}deg)`);
+    addEventListener("scroll", spin, { passive: true });
+    spin();
+  }
+
   /* Compagnon (data-compagnon) : l'objet de la première scène reste avec le visiteur, réduit, et finit la
      page comme il l'a commencée. Un seul nombre le pilote : --avance repart de 1 et revient à 0. Il ne se
      montre que dans une marge vide d'un grand écran, jamais sur un texte, une photo ou un bouton. */
@@ -1336,7 +1355,25 @@
       if (step < steps.length - 1) go(step + 1); else send(form);
     });
     go(0, false);
+    /* « Demander un devis pour mon commerce » : la prestation d'où l'on vient est déjà cochée. */
+    const picks = $$(".choix input", steps[0]);
+    const roots = (t) => new Set((t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().match(/[a-z]{4,}/g) || []).map((m) => m.slice(0, 5)));
+    let wish = "";
+    try { wish = sessionStorage.getItem("besoin") || ""; sessionStorage.setItem("besoin", ""); } catch { /* bloqué */ }
+    if (wish && picks.length) {
+      const said = roots(wish), words = picks.map((i) => roots(i.value));
+      // un mot commun à plusieurs lignes (« nettoyage ») ne départage rien
+      const score = words.map((w) => [...w].filter((x) => said.has(x) && words.filter((o) => o.has(x)).length === 1).length);
+      const best = Math.max(...score);
+      if (best && score.filter((n) => n === best).length === 1) picks[score.indexOf(best)].checked = true;
+    }
   });
+  addEventListener("click", (e) => {
+    const link = e.target.closest?.("main a[href]");
+    if (!link || link.pathname === location.pathname) return;
+    const from = link.closest("article, .card, li, .fiche");
+    try { sessionStorage.setItem("besoin", `${(from && $("h2, h3", from)?.textContent) || ""} ${link.textContent}`); } catch { /* bloqué */ }
+  }, true);
 
   /* Rappel discret : proposé une fois par visite sur ordinateur, à la demande sur téléphone.
      Il s'efface dès qu'un formulaire, le premier écran ou le pied de page est à l'écran. */
